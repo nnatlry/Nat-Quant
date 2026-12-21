@@ -39,3 +39,20 @@ ROBINS,2019-09-30,63.75,66,,efin_market_price_history_get (adjusted close); exit
 SCBB,2021-12-31,127,114,,efin_market_price_history_get (adjusted close); exit: SCBB has no price history in Efin so uses SCB (1:1 swap into SCBX)
 VNT,2021-12-31,38.5,34.25,,efin_market_price_history_get (adjusted close); exit: last trade 2022-03-11 (AGC tender)
 SVH,2022-09-30,476,430,,efin_market_price_history_get (adjusted close); exit: last trade 2022-12-07 before delisting 2022-12-08
+GL,2016-03-31,20.1,36,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+PTG,2016-03-31,13.9,24.6,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+TKN,2016-03-31,10.3,17.3,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+BSRC,2016-09-30,5.9,12.8,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+KSL,2016-09-30,4.04,5.65,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap; calendar quarter-end prices (fiscal quarters end Jan/Apr/Jul/Oct or Feb/May/Aug/Nov)
+STA,2016-09-30,11.27295,22.1605,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+AEONTS,2017-09-30,101,103.5,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap; calendar quarter-end prices (fiscal quarters end Jan/Apr/Jul/Oct or Feb/May/Aug/Nov)
+PTG,2019-03-31,10,19.5,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+STA,2020-03-31,11,27.25,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+SUPER,2020-03-31,0.35,0.94,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+TQM,2020-03-31,33.625,66.75,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+PSL,2021-03-31,12.4,20.9,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+RCL,2021-03-31,25.5,55,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+NEX,2021-09-30,8.25,19.5,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+SINGER,2021-09-30,39.304,53,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+TIPH,2021-09-30,42.5,77,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+TFG,2022-03-31,4.14,6.45,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
