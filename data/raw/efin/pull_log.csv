@@ -139,3 +139,5 @@ valuation_quarter/THG,efin_valuation_quarter_get,symbol=THG fiscal_year=2026 lim
 valuation_quarter/QH,efin_valuation_quarter_get,symbol=QH fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:31+00:00
 valuation_quarter/DMT,efin_valuation_quarter_get,symbol=DMT fiscal_year=2026 limit_year=12,1,24,,2026-12-21T08:33+00:00
 valuation_quarter/PSL,efin_valuation_quarter_get,symbol=PSL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:33+00:00
+valuation_quarter/JMART,efin_valuation_quarter_get,symbol=JMART fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:35+00:00
+valuation_quarter/JMT,efin_valuation_quarter_get,symbol=JMT fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:35+00:00
