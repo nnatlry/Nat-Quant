@@ -29,3 +29,7 @@ valuation_quarter/BBL,efin_valuation_quarter_get,symbol=BBL fiscal_year=2026 lim
 valuation_quarter/BDMS,efin_valuation_quarter_get,symbol=BDMS fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:48+00:00
 valuation_quarter/CPN,efin_valuation_quarter_get,symbol=CPN fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:49+00:00
 valuation_quarter/SCC,efin_valuation_quarter_get,symbol=SCC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:49+00:00
+valuation_quarter/BAY,efin_valuation_quarter_get,symbol=BAY fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:50+00:00
+valuation_quarter/TTB,efin_valuation_quarter_get,symbol=TTB fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:50+00:00
+valuation_quarter/PTTGC,efin_valuation_quarter_get,symbol=PTTGC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:51+00:00
+valuation_quarter/CPF,efin_valuation_quarter_get,symbol=CPF fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:51+00:00
