@@ -15,3 +15,12 @@
 
 ## SCGP
 - Listed 2020-10-22 (IPO). No market data before 2020Q4. 2022Q2 D/E 0.18 looks like an artifact (neighbours ~0.6) — winsorize/flag.
+
+## AWC
+- Listed 2019-10-10 (IPO). No market data before 2019Q4.
+
+## TCAP
+- 2019Q4: TCAP deconsolidated TMB/TBANK merger → D/E drops 6.4→1.2 (holding-company balance sheet). ROE 2019Q4–2020Q3 inflated (16–20%) by one-off gain; DY 2020 ~21–26% includes special dividend. Treat D/E across the break with care for banks (bank D/E not comparable to non-banks anyway).
+
+## COM7
+- Listed 2015-08-10. Small cap in 2016–2019 (6–32bn) → probably outside top-100 early in train; universe screen decides. 2021Q4 pbv 37 is an artifact (ignored; pbv unused).
