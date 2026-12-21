@@ -144,3 +144,11 @@
 ## BCH / STA (COVID windfall)
 - BCH: ROE jumped to 54–79% in 2021Q3–2022Q3 from COVID revenue. STA: ROE 30–49% in 2020Q4–2021Q4 (glove boom). A trailing Quality signal will chase these after the peak has passed. This is a known limitation of Quality: worth noting in the report and testing robustness with a "stable ROE" variant (e.g. the 8Q median).
 - STA DY = 0 for 2018Q1–Q4, the same Efin gap seen in SPALI.
+
+## BTS (fiscal year ends March)
+- Efin labels year/quarter by BTS's fiscal year (FY2026 Q4 = period ending 2026-03-31). **The q column in this CSV was relabeled by the calendar quarter of fin_state** to line up with other stocks; data runs 2014Q2–2026Q1 (48 rows).
+- There is no 2026-06-30 or 2026-09-30 data yet in the pull (FY2027 not yet requested). If needed for the test period, pull again with fiscal_year=2027.
+- Publication lag: BTS's year-end statements (period ending March) are due within 3 months, the same as other companies' Q4, so lag them by fin_state month (Mar → 3 months, other quarters → 45 days).
+
+## RAM
+- pbv 64.4 in 2019Q1 and 11.6–12.0 in 2021Q2–Q3 are glitches (pbv is not used). RAM had a 2019 par split, but mcap was not affected.
