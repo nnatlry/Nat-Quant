@@ -583,3 +583,13 @@
 - ถูกเพิกถอน 2022-12-08 (BDMS tender offer) เข้า universe ตลอด train
 - ROE 15–24% และ D/E ~0.3 คงที่ เป็นตัวอย่าง high-quality ที่ดี
 - ต้องปิดสถานะ 2022-12 ที่ราคา tender
+
+## BSRC (Bangchak Sriracha, formerly ESSO)
+- เปลี่ยนชื่อจาก ESSO → BSRC ในปี 2023 (Efin ใช้ชื่อปัจจุบันตลอดช่วง) ถูกเพิกถอน 2025-12-12 (รวมกับ BCP)
+- โรงกลั่น ROE ผันผวนมาก (−62% ถึง +58%) จาก stock gain/loss ของน้ำมัน cyclical ไม่ใช่ quality ต้อง winsorize และใช้ 8Q median เป็น robustness
+- DY 8–10% ปี 2018, 2023 จากปันผลพิเศษ ใช้ XD calendar แทน
+
+## SSC (Sermsuk)
+- **ปีบัญชีสิ้นสุดเดือนกันยายนตั้งแต่ปี 2016** (Efin: 2016-09-30 = "2016Q4", 2016-12-31 = "2017Q1") ต้องใช้ lag 3 เดือนกับงวด 09-30
+- ROE ติดลบ/เกือบ 0 ตลอด train mcap 13–21b ช่วง 2015–2018 จากนั้นต่ำกว่า cutoff
+- ถูกเพิกถอน 2024-12-20 (ThaiBev tender) อยู่ใน test
