@@ -91,3 +91,19 @@ def test_fundamentals_not_used_before_publication():
     # At 2020-12-31 the Q4 statement is not out yet (annual: +90 days), so Q3 is used
     assert got.loc[T("2020-12-31"), "roe"] == 10.0
     assert got.loc[T("2021-03-31"), "roe"] == 20.0
+
+
+def test_top_n_turnover_and_newey_west_ols():
+    from natquant import backtest as B
+    sig = pd.DataFrame({
+        "qend": pd.to_datetime(["2020-03-31"] * 3 + ["2020-06-30"] * 3),
+        "symbol": ["A", "B", "C", "A", "B", "C"],
+        "s": [3, 2, 1, 1, 2, 3], "fwd_return": [0.1, 0.0, -0.1, 0.2, 0.0, 0.4]})
+    port = B.top_n_portfolio(sig, "s", n=2)
+    assert np.allclose(port["return"], [0.05, 0.2])
+    assert np.isclose(port["turnover"].iloc[1], 0.5)  # A replaced by C
+    rng = np.random.default_rng(0)
+    x = pd.Series(rng.normal(size=200))
+    y = 0.01 + 0.5 * x + pd.Series(rng.normal(scale=0.01, size=200))
+    t = B.ols_newey_west(y, x.to_frame("x"))
+    assert abs(t.loc["alpha", "coef"] - 0.01) < 0.005 and abs(t.loc["x", "coef"] - 0.5) < 0.01
