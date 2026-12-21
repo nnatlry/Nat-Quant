@@ -72,3 +72,15 @@
 
 ## MBK
 - Losses 2021–2022 (COVID, mall). DY=0 2021–2022 consistent with no dividend. Mcap ~20–45bn; borderline top-100 member.
+
+## HANA
+- Clean. Losses 2024Q4–2025Q3. Mcap swings 14–71bn; borderline top-100.
+
+## GUNKUL
+- DY near zero 2015–2019 looks too low (company paid small dividends; check XD calendar). pbv artifacts 2015 (8–18x). D/E 2.1–3.2 in 2018–2022.
+
+## BA
+- Airline: deep COVID losses 2020–2022 (ROE −50%). 2021Q3 D/E jump 1.5→2.7 (equity erosion). DY=0 2021–2023 (no dividend).
+
+## GLOBAL
+- DY 0.1–0.4% in 2015–2016 looks low; GLOBAL pays mostly stock dividends, so cash DY understates total payout. Check XD calendar for stock dividends (they change share count, not mcap).
