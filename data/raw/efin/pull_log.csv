@@ -77,3 +77,7 @@ valuation_quarter/BLA,efin_valuation_quarter_get,symbol=BLA fiscal_year=2026 lim
 valuation_quarter/SAWAD,efin_valuation_quarter_get,symbol=SAWAD fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:02+00:00
 valuation_quarter/PLANB,efin_valuation_quarter_get,symbol=PLANB fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:02+00:00
 valuation_quarter/RCL,efin_valuation_quarter_get,symbol=RCL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:02+00:00
+valuation_quarter/GPSC,efin_valuation_quarter_get,symbol=GPSC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:03+00:00
+valuation_quarter/SPI,efin_valuation_quarter_get,symbol=SPI fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:03+00:00
+valuation_quarter/TRUE,efin_valuation_quarter_get,symbol=TRUE fiscal_year=2026 limit_year=4,1,15,,2026-12-21T08:04+00:00
+valuation_quarter/TRUEE,efin_valuation_quarter_get,symbol=TRUEE fiscal_year=2023 limit_year=9,1,32,,2026-12-21T08:04+00:00
