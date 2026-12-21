@@ -206,3 +206,5 @@ valuation_quarter,efin_valuation_quarter_get,"symbol=ANAN fiscal_year=2026 limit
 valuation_quarter,efin_valuation_quarter_get,"symbol=ASK fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
 valuation_quarter,efin_valuation_quarter_get,"symbol=CHAYO fiscal_year=2026 limit_year=12",1,36,36,2026-12-21
 valuation_quarter,efin_valuation_quarter_get,"symbol=KSL fiscal_year=2026 limit_year=12",1,48,48,2026-12-21
+valuation_quarter/TTCL,efin_valuation_quarter_get,"symbol=TTCL,fiscal_year=2026,limit_year=12",1,47,,2026-12-21T08:49:20Z
+valuation_quarter/IFEC,efin_valuation_quarter_get,"symbol=IFEC,fiscal_year=2024,limit_year=10",1,33,,2026-12-21T08:49:20Z
