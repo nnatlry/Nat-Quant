@@ -61,3 +61,7 @@ valuation_quarter/CENTEL,efin_valuation_quarter_get,symbol=CENTEL fiscal_year=20
 valuation_quarter/TFG,efin_valuation_quarter_get,symbol=TFG fiscal_year=2026 limit_year=12,1,46,,2026-12-21T07:57+00:00
 valuation_quarter/SPRC,efin_valuation_quarter_get,symbol=SPRC fiscal_year=2026 limit_year=12,1,45,,2026-12-21T07:57+00:00
 valuation_quarter/ITC,efin_valuation_quarter_get,symbol=ITC fiscal_year=2026 limit_year=12,1,17,,2026-12-21T07:57+00:00
+valuation_quarter/BGRIM,efin_valuation_quarter_get,symbol=BGRIM fiscal_year=2026 limit_year=12,1,40,,2026-12-21T07:58+00:00
+valuation_quarter/TIDLOR,efin_valuation_quarter_get,symbol=TIDLOR fiscal_year=2026 limit_year=12,1,9,,2026-12-21T07:58+00:00
+valuation_quarter/SCCC,efin_valuation_quarter_get,symbol=SCCC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:58+00:00
+valuation_quarter/LH,efin_valuation_quarter_get,symbol=LH fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:58+00:00

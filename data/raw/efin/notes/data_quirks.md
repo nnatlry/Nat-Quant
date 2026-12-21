@@ -48,3 +48,15 @@
 
 ## ITC
 - Listed 2022-12-09 (IPO). Test-period only for practical purposes; 2022Q4 ROE 33% is post-IPO TTM artifact.
+
+## BGRIM
+- Listed 2017-07-19 (IPO). Pre-IPO ROE 23–42% has no market data.
+
+## TIDLOR
+- Current security listed 2025-05-15 (holding-company restructure). Original TIDLOR listed 2021-05 → 2021H2–2022 train data lives under the old security (not reachable by this symbol). 2025Q1/2024Q2 rows are garbage (roe 0, roa 65790) → drop. Low priority: only ~3 train review dates affected.
+
+## SCCC
+- 2016Q3–2017Q1: D/E jumps 0.8→1.6–2.8 (regional acquisitions); current ratio 0.3 in 2017Q1. Real, not an artifact.
+
+## LH
+- Clean series. ROE trends down from ~21% (2018) to ~5% (2026).
