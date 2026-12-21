@@ -170,3 +170,7 @@ valuation_quarter/ITD,efin_valuation_quarter_get,symbol=ITD fiscal_year=2026 lim
 valuation_quarter/EASTW,efin_valuation_quarter_get,symbol=EASTW fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:34+00:00
 valuation_quarter/BLAND,efin_valuation_quarter_get,symbol=BLAND fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:34+00:00
 efin_screen,efin_valuation_daily_get,"from=D-7d to=D limit=1; 140 symbols",1,140,140,2026-12-21
+valuation_quarter/TKN,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,45,,2026-12-21
+valuation_quarter/STGT,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,28,,2026-12-21
+valuation_quarter/DCC,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
+valuation_quarter/SPCG,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
