@@ -143,3 +143,5 @@ valuation_quarter/JMART,efin_valuation_quarter_get,symbol=JMART fiscal_year=2026
 valuation_quarter/JMT,efin_valuation_quarter_get,symbol=JMT fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:35+00:00
 valuation_quarter/ACE,efin_valuation_quarter_get,symbol=ACE fiscal_year=2026 limit_year=12,1,30,,2026-12-21T08:37+00:00
 valuation_quarter/PTL,efin_valuation_quarter_get,symbol=PTL fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:37+00:00
+valuation_quarter/THANI,efin_valuation_quarter_get,symbol=THANI fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:39+00:00
+valuation_quarter/MTI,efin_valuation_quarter_get,symbol=MTI fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:39+00:00
