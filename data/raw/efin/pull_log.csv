@@ -155,3 +155,5 @@ valuation_quarter/ALUCON,efin_valuation_quarter_get,symbol=ALUCON fiscal_year=20
 valuation_quarter/UVAN,efin_valuation_quarter_get,symbol=UVAN fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:26+00:00
 valuation_quarter/SCBB,efin_valuation_quarter_get,symbol=SCBB fiscal_year=2022 limit_year=8,1,28,,2026-12-21T08:27+00:00
 valuation_quarter/INTUCH,efin_valuation_quarter_get,symbol=INTUCH fiscal_year=2023 limit_year=9,1,36,,2026-12-21T08:27+00:00
+valuation_quarter/DTAC,efin_valuation_quarter_get,symbol=DTAC fiscal_year=2022 limit_year=8,1,32,,2026-12-21T08:28+00:00
+valuation_quarter/GULFI,efin_valuation_quarter_get,symbol=GULFI fiscal_year=2024 limit_year=10,1,31,,2026-12-21T08:28+00:00
