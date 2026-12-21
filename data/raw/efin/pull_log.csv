@@ -25,3 +25,7 @@ valuation_quarter,efin_valuation_quarter_get,symbol=KBANK fiscal_year=2026 limit
 valuation_quarter/PTTEP,efin_valuation_quarter_get,symbol=PTTEP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:46+00:00
 valuation_quarter/SCB,efin_valuation_quarter_get,symbol=SCB fiscal_year=2026 limit_year=12,1,19,,2026-12-21T07:46+00:00
 valuation_quarter/CPALL,efin_valuation_quarter_get,symbol=CPALL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:46+00:00
+valuation_quarter/BBL,efin_valuation_quarter_get,symbol=BBL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:48+00:00
+valuation_quarter/BDMS,efin_valuation_quarter_get,symbol=BDMS fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:48+00:00
+valuation_quarter/CPN,efin_valuation_quarter_get,symbol=CPN fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:49+00:00
+valuation_quarter/SCC,efin_valuation_quarter_get,symbol=SCC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:49+00:00
