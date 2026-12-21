@@ -182,3 +182,7 @@ valuation_quarter/RBF,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,
 valuation_quarter/FORTH,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
 valuation_quarter/AAI,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,18,,2026-12-21
 valuation_quarter/SUC,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
+valuation_quarter/SC,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
+valuation_quarter/SIS,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=KTIS fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SYNEX fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
