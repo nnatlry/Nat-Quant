@@ -60,3 +60,15 @@
 
 ## LH
 - Clean series. ROE trends down from ~21% (2018) to ~5% (2026).
+
+## BTG
+- IPO 2022-11-02. Pre-IPO rows (2022Q2–Q3) have no market data; 2022Q3 ROE 82.9% / D/E 5.0 reflect the pre-IPO capital base. Not usable before 2023 anyway (test period only).
+
+## IRPC
+- Refiner/petchem with long loss streaks (2019Q3–2020Q4, 2022Q4–2025Q4). Mcap fell from ~151bn (2018) to ~15bn (2025Q2).
+
+## TTW
+- Clean, stable utility. High ROE (~20%), low D/E.
+
+## MBK
+- Losses 2021–2022 (COVID, mall). DY=0 2021–2022 consistent with no dividend. Mcap ~20–45bn; borderline top-100 member.
