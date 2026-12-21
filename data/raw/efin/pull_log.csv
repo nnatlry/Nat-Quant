@@ -161,3 +161,5 @@ valuation_quarter/GLOW,efin_valuation_quarter_get,symbol=GLOW fiscal_year=2019 l
 valuation_quarter/BEC,efin_valuation_quarter_get,symbol=BEC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:29+00:00
 valuation_quarter/BIGC,efin_valuation_quarter_get,symbol=BIGC fiscal_year=2018 limit_year=4,1,10,,2026-12-21T08:30+00:00
 valuation_quarter/HEMRAJ,efin_valuation_quarter_get,symbol=HEMRAJ fiscal_year=2018 limit_year=4,1,4,,2026-12-21T08:30+00:00
+valuation_quarter/CIMBT,efin_valuation_quarter_get,symbol=CIMBT fiscal_year=2026 limit_year=12,1,46,,2026-12-21T08:31+00:00
+valuation_quarter/TTA,efin_valuation_quarter_get,symbol=TTA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:31+00:00
