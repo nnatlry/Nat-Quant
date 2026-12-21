@@ -140,3 +140,7 @@
 
 ## SPALI
 - DY = 0 for 2018Q1–Q4 although SPALI paid dividends every year. This is probably an Efin data gap: use the XD calendar instead of DY.
+
+## BCH / STA (COVID windfall)
+- BCH: ROE jumped to 54–79% in 2021Q3–2022Q3 from COVID revenue. STA: ROE 30–49% in 2020Q4–2021Q4 (glove boom). A trailing Quality signal will chase these after the peak has passed. This is a known limitation of Quality: worth noting in the report and testing robustness with a "stable ROE" variant (e.g. the 8Q median).
+- STA DY = 0 for 2018Q1–Q4, the same Efin gap seen in SPALI.
