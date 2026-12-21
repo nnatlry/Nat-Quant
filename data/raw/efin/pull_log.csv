@@ -200,3 +200,5 @@ valuation_quarter,efin_valuation_quarter_get,"symbol=UNIQ fiscal_year=2026 limit
 valuation_quarter,efin_valuation_quarter_get,"symbol=RS fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
 valuation_quarter,efin_valuation_quarter_get,"symbol=ONEE fiscal_year=2026 limit_year=12",1,23,23,2026-12-21
 valuation_quarter,efin_valuation_quarter_get,"symbol=BEAUTY fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=GL fiscal_year=2025 limit_year=11",1,24,24,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SAMART fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
