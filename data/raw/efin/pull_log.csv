@@ -167,3 +167,5 @@ valuation_quarter/JAS,efin_valuation_quarter_get,symbol=JAS fiscal_year=2026 lim
 valuation_quarter/KEX,efin_valuation_quarter_get,symbol=KEX fiscal_year=2025 limit_year=7,1,21,,2026-12-21T08:32+00:00
 valuation_quarter/STARK,efin_valuation_quarter_get,symbol=STARK fiscal_year=2024 limit_year=10,1,32,,2026-12-21T08:33+00:00
 valuation_quarter/ITD,efin_valuation_quarter_get,symbol=ITD fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:33+00:00
+valuation_quarter/EASTW,efin_valuation_quarter_get,symbol=EASTW fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:34+00:00
+valuation_quarter/BLAND,efin_valuation_quarter_get,symbol=BLAND fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:34+00:00
