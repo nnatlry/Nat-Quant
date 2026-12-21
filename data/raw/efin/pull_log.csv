@@ -69,3 +69,7 @@ valuation_quarter/BTG,efin_valuation_quarter_get,symbol=BTG fiscal_year=2026 lim
 valuation_quarter/IRPC,efin_valuation_quarter_get,symbol=IRPC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:00+00:00
 valuation_quarter/TTW,efin_valuation_quarter_get,symbol=TTW fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:00+00:00
 valuation_quarter/MBK,efin_valuation_quarter_get,symbol=MBK fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:00+00:00
+valuation_quarter/HANA,efin_valuation_quarter_get,symbol=HANA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:01+00:00
+valuation_quarter/GUNKUL,efin_valuation_quarter_get,symbol=GUNKUL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:01+00:00
+valuation_quarter/BA,efin_valuation_quarter_get,symbol=BA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:01+00:00
+valuation_quarter/GLOBAL,efin_valuation_quarter_get,symbol=GLOBAL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:01+00:00
