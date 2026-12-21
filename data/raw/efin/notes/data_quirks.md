@@ -96,3 +96,13 @@
 
 ## RCL
 - Shipping: mcap only 1.5–8bn in 2015–2020, so not top-100 until 2021. Freight boom ROE 45–103% 2021–2022 is real. DY 20–32% in 2022Q4–2023Q4 is TTM cash dividends over a crashed price; real, but extreme for winsorization.
+
+## GPSC
+- Current security listed 2015-05-18 (2015Q1 no market data). 2019Q2–Q3 D/E 5.1 is the GLOW acquisition bridge loan before the 2019Q4 rights issue (mcap 105→242bn from new shares, not price). Flag 2019Q3→Q4 mcap jump as capital raise, not return.
+
+## SPI
+- Holding company (Saha Pathana Inter-Holding): illiquid, thin float; net margin >50% from equity income. Mcap 12bn→37bn 2017 step. Consider excluding for liquidity.
+
+## TRUE / TRUEE
+- Amalgamation with DTAC: old TRUE (now TRUEE in Efin) delisted 2023-03-01, new TRUE listed same day. Stitch via restructure_map.csv. The 2022Q4→2023Q1 mcap jump (161→290bn) is new shares issued to DTAC holders, NOT a return; return across the switch quarter must use price ratio or be set missing.
+- 2019Q4→2020Q1 D/E jump 3.2→6.1 is TFRS16 lease capitalisation (applies to many stocks in 2020Q1).
