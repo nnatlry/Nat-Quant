@@ -30,3 +30,12 @@
 
 ## WHA
 - 2016 dividend_yield 0 though WHA paid dividends (DY field lags/zero in early data) → dividends for returns must come from XD calendar, not DY. 2015Q1 pbv 30.9 artifact.
+
+## OSP
+- Listed 2018-10-17 (IPO). Pre-IPO ROE 60–85% (pre-IPO capital structure) — no market data then, so not used.
+
+## TU
+- 2023Q4–2024Q3 TTM ROE ≈ -20% from Red Lobster impairment (one-off). Winsorize.
+
+## BCP
+- 2026Q2–Q3 ROE 31–42% likely includes one-off gain (inventory/asset sale); 2021Q3→2022 D/E step-up 1.7→2.4 from ESSO acquisition.
