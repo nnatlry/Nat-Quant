@@ -159,3 +159,5 @@ valuation_quarter/DTAC,efin_valuation_quarter_get,symbol=DTAC fiscal_year=2022 l
 valuation_quarter/GULFI,efin_valuation_quarter_get,symbol=GULFI fiscal_year=2024 limit_year=10,1,31,,2026-12-21T08:28+00:00
 valuation_quarter/GLOW,efin_valuation_quarter_get,symbol=GLOW fiscal_year=2019 limit_year=5,1,19,,2026-12-21T08:29+00:00
 valuation_quarter/BEC,efin_valuation_quarter_get,symbol=BEC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:29+00:00
+valuation_quarter/BIGC,efin_valuation_quarter_get,symbol=BIGC fiscal_year=2018 limit_year=4,1,10,,2026-12-21T08:30+00:00
+valuation_quarter/HEMRAJ,efin_valuation_quarter_get,symbol=HEMRAJ fiscal_year=2018 limit_year=4,1,4,,2026-12-21T08:30+00:00
