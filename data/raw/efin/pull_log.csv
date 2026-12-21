@@ -125,3 +125,7 @@ valuation_quarter/AURA,efin_valuation_quarter_get,symbol=AURA fiscal_year=2026 l
 valuation_quarter/EA,efin_valuation_quarter_get,symbol=EA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:19+00:00
 valuation_quarter/SKR,efin_valuation_quarter_get,symbol=SKR fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:20+00:00
 valuation_quarter/AYUD,efin_valuation_quarter_get,symbol=AYUD fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:20+00:00
+valuation_quarter/ERW,efin_valuation_quarter_get,symbol=ERW fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:21+00:00
+valuation_quarter/BCT,efin_valuation_quarter_get,symbol=BCT fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:21+00:00
+valuation_quarter/PR9,efin_valuation_quarter_get,symbol=PR9 fiscal_year=2026 limit_year=12,1,35,,2026-12-21T08:23+00:00
+valuation_quarter/EPG,efin_valuation_quarter_get,symbol=EPG fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:23+00:00
