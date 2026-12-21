@@ -53,3 +53,7 @@ valuation_quarter/EGCO,efin_valuation_quarter_get,symbol=EGCO fiscal_year=2026 l
 valuation_quarter/KCE,efin_valuation_quarter_get,symbol=KCE fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:55+00:00
 valuation_quarter/WHA,efin_valuation_quarter_get,symbol=WHA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:55+00:00
 valuation_quarter/CBG,efin_valuation_quarter_get,symbol=CBG fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:55+00:00
+valuation_quarter/OSP,efin_valuation_quarter_get,symbol=OSP fiscal_year=2026 limit_year=12,1,35,,2026-12-21T07:56+00:00
+valuation_quarter/MTC,efin_valuation_quarter_get,symbol=MTC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:56+00:00
+valuation_quarter/TU,efin_valuation_quarter_get,symbol=TU fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:56+00:00
+valuation_quarter/BCP,efin_valuation_quarter_get,symbol=BCP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:56+00:00
