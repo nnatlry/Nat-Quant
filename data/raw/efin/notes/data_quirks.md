@@ -24,3 +24,9 @@
 
 ## COM7
 - Listed 2015-08-10. Small cap in 2016–2019 (6–32bn) → probably outside top-100 early in train; universe screen decides. 2021Q4 pbv 37 is an artifact (ignored; pbv unused).
+
+## EGCO
+- 2018Q1–Q4 ROE 22–32% inflated by one-off gains (net_margin >100% in 2018Q1–Q2). 2023Q4–2024Q3 TTM ROE ≈ -7.5% from impairment (Paju/Linden). Consider winsorizing ROE cross-sectionally.
+
+## WHA
+- 2016 dividend_yield 0 though WHA paid dividends (DY field lags/zero in early data) → dividends for returns must come from XD calendar, not DY. 2015Q1 pbv 30.9 artifact.
