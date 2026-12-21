@@ -116,3 +116,17 @@
 
 ## OR
 - IPO 2021-02-11. 2021 DY 0.3% (first dividend not yet in TTM).
+
+## THAI
+- 2021Q1 missing (no row). Market cap = 0 from 2021Q3 to 2025Q2 (trading suspended during rehabilitation) and was written as blank. ROE = 0 while equity was negative, and D/E is negative: treat as missing/invalid, not as 0.
+- 2025Q3 onward is after the debt-to-equity conversion and relisting (share count changed a lot), so mcap cannot be used to compute returns across the suspension period.
+
+## BANPU (new security)
+- Efin says the current BANPU security was listed on 2026-07-31. There is market data from 2026Q3 only (4 rows); fundamentals from before that belong to the old security. Use the old symbol for 2016–2026Q2.
+
+## BANPUU (old BANPU security)
+- Delisted 2026-07-31. It has the full 2015Q1–2026Q1 history, so use it for the whole train period.
+- 2026Q1 ROE differs from the new BANPU's 2026Q1 (-1.01 vs 3.49) because each is computed on its own basis. Use BANPUU up to the switch date.
+
+## TOA
+- IPO on 2017-10-10. Before the IPO, ROE is very high (81–315%) and D/E is high (pre-IPO capital structure). There is no market data, so it never enters the universe before 2018, but the 2017Q3 ROE still affects TTM/lag calculations: start using fundamentals from 2017Q4.
