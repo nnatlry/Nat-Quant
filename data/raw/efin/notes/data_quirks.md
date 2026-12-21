@@ -39,3 +39,12 @@
 
 ## BCP
 - 2026Q2–Q3 ROE 31–42% likely includes one-off gain (inventory/asset sale); 2021Q3→2022 D/E step-up 1.7→2.4 from ESSO acquisition.
+
+## TFG
+- Listed 2015-10-08. 2016Q2→Q3 mcap 10.0bn→24.5bn→36.0bn (rally + possible capital increase); small cap pre-2017 → likely out of top-100 early. 2025Q4→2026Q1 mcap 26→50bn: check for share split/capital change before using mcap returns.
+
+## SPRC
+- Listed 2015-12-08 (current security). Refiner: ROE swings -39%..+52% with crack spreads; mcap 2026Q2→Q3 33→62bn.
+
+## ITC
+- Listed 2022-12-09 (IPO). Test-period only for practical purposes; 2022Q4 ROE 33% is post-IPO TTM artifact.
