@@ -165,3 +165,5 @@ valuation_quarter/CIMBT,efin_valuation_quarter_get,symbol=CIMBT fiscal_year=2026
 valuation_quarter/TTA,efin_valuation_quarter_get,symbol=TTA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:31+00:00
 valuation_quarter/JAS,efin_valuation_quarter_get,symbol=JAS fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:32+00:00
 valuation_quarter/KEX,efin_valuation_quarter_get,symbol=KEX fiscal_year=2025 limit_year=7,1,21,,2026-12-21T08:32+00:00
+valuation_quarter/STARK,efin_valuation_quarter_get,symbol=STARK fiscal_year=2024 limit_year=10,1,32,,2026-12-21T08:33+00:00
+valuation_quarter/ITD,efin_valuation_quarter_get,symbol=ITD fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:33+00:00
