@@ -151,3 +151,5 @@ valuation_quarter/SCGD,efin_valuation_quarter_get,symbol=SCGD fiscal_year=2026 l
 valuation_quarter/DOHOME,efin_valuation_quarter_get,symbol=DOHOME fiscal_year=2026 limit_year=12,1,32,,2026-12-21T08:43+00:00
 valuation_quarter/ICC,efin_valuation_quarter_get,symbol=ICC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:25+00:00
 valuation_quarter/TPIPP,efin_valuation_quarter_get,symbol=TPIPP fiscal_year=2026 limit_year=12,1,40,,2026-12-21T08:25+00:00
+valuation_quarter/ALUCON,efin_valuation_quarter_get,symbol=ALUCON fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:26+00:00
+valuation_quarter/UVAN,efin_valuation_quarter_get,symbol=UVAN fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:26+00:00
