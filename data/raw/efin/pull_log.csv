@@ -37,3 +37,7 @@ valuation_quarter/BH,efin_valuation_quarter_get,symbol=BH fiscal_year=2026 limit
 valuation_quarter/MINT,efin_valuation_quarter_get,symbol=MINT fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:52+00:00
 valuation_quarter/IVL,efin_valuation_quarter_get,symbol=IVL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:53+00:00
 valuation_quarter/TOP,efin_valuation_quarter_get,symbol=TOP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:53+00:00
+valuation_quarter/BEM,efin_valuation_quarter_get,symbol=BEM fiscal_year=2026 limit_year=12,1,45,,2026-12-21T07:54+00:00
+valuation_quarter/TISCO,efin_valuation_quarter_get,symbol=TISCO fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:54+00:00
+valuation_quarter/KKP,efin_valuation_quarter_get,symbol=KKP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:55+00:00
+valuation_quarter/KTC,efin_valuation_quarter_get,symbol=KTC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:55+00:00
