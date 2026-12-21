@@ -119,3 +119,7 @@ valuation_quarter/SPC,efin_valuation_quarter_get,symbol=SPC fiscal_year=2026 lim
 valuation_quarter/CHG,efin_valuation_quarter_get,symbol=CHG fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:16+00:00
 valuation_quarter/CKP,efin_valuation_quarter_get,symbol=CKP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:17+00:00
 valuation_quarter/STANLY,efin_valuation_quarter_get,symbol=STANLY fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:17+00:00
+valuation_quarter/VIBHA,efin_valuation_quarter_get,symbol=VIBHA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:18+00:00
+valuation_quarter/VGI,efin_valuation_quarter_get,symbol=VGI fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:18+00:00
+valuation_quarter/AURA,efin_valuation_quarter_get,symbol=AURA fiscal_year=2026 limit_year=12,1,17,,2026-12-21T08:19+00:00
+valuation_quarter/EA,efin_valuation_quarter_get,symbol=EA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:19+00:00
