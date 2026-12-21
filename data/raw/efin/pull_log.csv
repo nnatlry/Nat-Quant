@@ -111,3 +111,7 @@ valuation_quarter/AEONTS,efin_valuation_quarter_get,symbol=AEONTS fiscal_year=20
 valuation_quarter/ICHI,efin_valuation_quarter_get,symbol=ICHI fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:11+00:00
 valuation_quarter/PB,efin_valuation_quarter_get,symbol=PB fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:13+00:00
 valuation_quarter/BAM,efin_valuation_quarter_get,symbol=BAM fiscal_year=2026 limit_year=12,1,30,,2026-12-21T08:13+00:00
+valuation_quarter/SJWD,efin_valuation_quarter_get,symbol=SJWD fiscal_year=2026 limit_year=12,1,46,,2026-12-21T08:14+00:00
+valuation_quarter/BCPG,efin_valuation_quarter_get,symbol=BCPG fiscal_year=2026 limit_year=12,1,42,,2026-12-21T08:14+00:00
+valuation_quarter/PRM,efin_valuation_quarter_get,symbol=PRM fiscal_year=2026 limit_year=12,1,39,,2026-12-21T08:15+00:00
+valuation_quarter/M,efin_valuation_quarter_get,symbol=M fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:15+00:00
