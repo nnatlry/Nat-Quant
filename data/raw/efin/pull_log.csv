@@ -186,3 +186,7 @@ valuation_quarter/SC,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1
 valuation_quarter/SIS,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
 valuation_quarter,efin_valuation_quarter_get,"symbol=KTIS fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
 valuation_quarter,efin_valuation_quarter_get,"symbol=SYNEX fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=STPI fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=TGH fiscal_year=2026 limit_year=12",1,32,32,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=DITTO fiscal_year=2026 limit_year=12",1,24,24,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SCAP fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
