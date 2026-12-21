@@ -152,3 +152,22 @@
 
 ## RAM
 - pbv 64.4 in 2019Q1 and 11.6–12.0 in 2021Q2–Q3 are glitches (pbv is not used). RAM had a 2019 par split, but mcap was not affected.
+
+## SIRI
+- Several rights offerings / capital increases (e.g. 2022–2023) cause mcap jumps that are not returns. Use price-based returns only.
+
+## WHAUP
+- IPO on 2017-04-10. Market data starts in 2017Q2. DY = 0 in 2017 is the first year after IPO.
+- net_margin > 100% (ROE is driven by share of profit from associates). Not used directly.
+
+## LHFG (bank)
+- D/E of 5–10 is structural for banks (deposits are liabilities); use sector-neutral scoring or drop D/E for financials. D/E fell from 9.5 to 5.0 in 2017Q3 when CTBC bought a stake and injected capital (mcap jumped from 24.5bn to 38.3bn because of the new shares, not a return).
+
+## STECON (new holding company of STEC)
+- Listed 2024-10-29 (replacing STEC). The 2024Q3 row is the pre-IPO holding-company shell (ROE 0, D/E negative): do not use it. Use the old STEC for the train period.
+
+## STEC (old security of STECON)
+- Delisted 2024-10-29. Data runs 2015Q1–2024Q2. 2017Q4–2018Q3 ROE is negative (TTM includes a one-off loss).
+
+## TASCO
+- 2015Q1 pbv 22.8 is a glitch. In 2015 mcap rose from 16bn to 62bn, partly from a capital increase (not only price), and ROE was 50–62% in 2015–2016. Before using it, check TASCO's top-100 status against the point-in-time ranking.

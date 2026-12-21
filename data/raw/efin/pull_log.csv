@@ -101,3 +101,9 @@ valuation_quarter/BTS,efin_valuation_quarter_get,symbol=BTS fiscal_year=2026 lim
 valuation_quarter/AP,efin_valuation_quarter_get,symbol=AP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:11+00:00
 valuation_quarter/RAM,efin_valuation_quarter_get,symbol=RAM fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:12+00:00
 valuation_quarter/TVO,efin_valuation_quarter_get,symbol=TVO fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:12+00:00
+valuation_quarter/SIRI,efin_valuation_quarter_get,symbol=SIRI fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:13+00:00
+valuation_quarter/WHAUP,efin_valuation_quarter_get,symbol=WHAUP fiscal_year=2026 limit_year=12,1,40,,2026-12-21T08:13+00:00
+valuation_quarter/LHFG,efin_valuation_quarter_get,symbol=LHFG fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:14+00:00
+valuation_quarter/STECON,efin_valuation_quarter_get,symbol=STECON fiscal_year=2026 limit_year=12,1,9,,2026-12-21T08:14+00:00
+valuation_quarter/STEC,efin_valuation_quarter_get,symbol=STEC fiscal_year=2024 limit_year=10,1,38,,2026-12-21T08:15+00:00
+valuation_quarter/TASCO,efin_valuation_quarter_get,symbol=TASCO fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:15+00:00
