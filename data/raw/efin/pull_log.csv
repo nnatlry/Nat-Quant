@@ -169,3 +169,4 @@ valuation_quarter/STARK,efin_valuation_quarter_get,symbol=STARK fiscal_year=2024
 valuation_quarter/ITD,efin_valuation_quarter_get,symbol=ITD fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:33+00:00
 valuation_quarter/EASTW,efin_valuation_quarter_get,symbol=EASTW fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:34+00:00
 valuation_quarter/BLAND,efin_valuation_quarter_get,symbol=BLAND fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:34+00:00
+efin_screen,efin_valuation_daily_get,"from=D-7d to=D limit=1; 140 symbols",1,140,140,2026-12-21
