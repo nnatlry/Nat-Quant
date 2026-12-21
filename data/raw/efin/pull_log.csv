@@ -73,3 +73,7 @@ valuation_quarter/HANA,efin_valuation_quarter_get,symbol=HANA fiscal_year=2026 l
 valuation_quarter/GUNKUL,efin_valuation_quarter_get,symbol=GUNKUL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:01+00:00
 valuation_quarter/BA,efin_valuation_quarter_get,symbol=BA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:01+00:00
 valuation_quarter/GLOBAL,efin_valuation_quarter_get,symbol=GLOBAL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:01+00:00
+valuation_quarter/BLA,efin_valuation_quarter_get,symbol=BLA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:02+00:00
+valuation_quarter/SAWAD,efin_valuation_quarter_get,symbol=SAWAD fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:02+00:00
+valuation_quarter/PLANB,efin_valuation_quarter_get,symbol=PLANB fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:02+00:00
+valuation_quarter/RCL,efin_valuation_quarter_get,symbol=RCL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:02+00:00

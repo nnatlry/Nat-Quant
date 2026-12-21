@@ -84,3 +84,15 @@
 
 ## GLOBAL
 - DY 0.1–0.4% in 2015–2016 looks low; GLOBAL pays mostly stock dividends, so cash DY understates total payout. Check XD calendar for stock dividends (they change share count, not mcap).
+
+## BLA
+- Life insurer: D/E 4.5–10 is structural (policy reserves), so raw D/E penalises insurers. Consider sector-neutral D/E or excluding D/E for financials. 2016Q1 loss (ROE −14%) and 2017Q1 ROE 43.8% look like TTM artifacts around reserve-basis changes.
+
+## SAWAD
+- DY ~0.01% 2015–2019 and 2024–2025: SAWAD paid mainly stock dividends; cash DY understates payout. Mcap jumps with stock dividends do not imply returns; check share-count changes via XD calendar. 2018Q2 mcap 33.9bn vs 55–66bn around it looks like a data glitch; flag.
+
+## PLANB
+- Current security listed 2015-02-17. pbv artifacts 2015–2016 (6–8x). 2020Q1 mcap 11.5bn (COVID trough); top-100 borderline.
+
+## RCL
+- Shipping: mcap only 1.5–8bn in 2015–2020, so not top-100 until 2021. Freight boom ROE 45–103% 2021–2022 is real. DY 20–32% in 2022Q4–2023Q4 is TTM cash dividends over a crashed price; real, but extreme for winsorization.
