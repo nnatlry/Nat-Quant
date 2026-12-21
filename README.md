@@ -36,5 +36,6 @@ accruing the index's trailing dividend yield daily. Annual dividend contribution
 pip install -r requirements.txt
 python scripts/build_benchmark.py   # data/processed/set100_tri_approx.csv
 python scripts/build_quarterly.py   # data/processed/{universe_q,returns_q,signals_q}.csv + checks_q.txt
+python scripts/analyze_train.py     # data/processed/train_report.md (train period only)
 pytest -q
 ```
