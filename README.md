@@ -36,6 +36,10 @@ accruing the index's trailing dividend yield daily. Annual dividend contribution
 pip install -r requirements.txt
 python scripts/build_benchmark.py   # data/processed/set100_tri_approx.csv
 python scripts/build_quarterly.py   # data/processed/{universe_q,returns_q,signals_q}.csv + checks_q.txt
-python scripts/analyze_train.py     # data/processed/train_report.md (train period only)
+python scripts/analyze_train.py     # data/processed/train_report.md
+python scripts/build_quarterly.py test   # *_test.csv (formations 2022-12-31 .. 2026-03-31)
+python scripts/analyze_train.py test     # data/processed/test_report.md (run once, config frozen in docs/FROZEN_CONFIG.md)
 pytest -q
 ```
+
+Copies of the two reports are kept in `docs/results/` (`data/processed/` is not committed).
