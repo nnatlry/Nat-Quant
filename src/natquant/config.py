@@ -20,6 +20,9 @@ DATA_START = pd.Timestamp("2016-01-04")
 TRAIN_START = pd.Timestamp("2016-01-04")
 TRAIN_END = pd.Timestamp("2022-12-30")  # last trading day of 2022
 TEST_START = pd.Timestamp("2023-01-03")
+# Last test formation date: its holding quarter (to 2026-06-30) is the last
+# one Efin had market caps for when the data were pulled (Dec 2026).
+TEST_LAST_FORMATION = pd.Timestamp("2026-03-31")
 
 # Universe rebuild dates follow SET100's semi-annual review cycle.
 # Membership chosen on the last trading day of June / December is used

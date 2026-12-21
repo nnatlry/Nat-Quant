@@ -139,3 +139,32 @@ YNP,2017-06-30,0,suspended (mcap 0)
 TRITN,2017-06-30,2008,efin_valuation_daily_get
 MAX,2017-06-30,1194,efin_valuation_daily_get
 SCAN,2016-06-30,0,suspended (mcap 0)
+SABUY,2022-12-30,,efin_valuation_daily_get (no data under this symbol)
+SAPPE,2024-06-28,31291,efin_valuation_daily_get
+SAPPE,2025-06-30,8786,efin_valuation_daily_get
+SNNP,2025-06-30,8448,efin_valuation_daily_get
+SISB,2024-06-28,34310,efin_valuation_daily_get
+SAV,2024-06-28,14016,efin_valuation_daily_get
+SAV,2025-06-30,6656,efin_valuation_daily_get
+SAV,2025-12-30,7488,efin_valuation_daily_get
+SKY,2024-06-28,17744,efin_valuation_daily_get
+ROJNA,2024-06-28,12325,efin_valuation_daily_get
+MOSHI,2024-06-28,15262,efin_valuation_daily_get
+MOSHI,2025-06-30,13282,efin_valuation_daily_get
+MOSHI,2025-12-30,11385,efin_valuation_daily_get
+KGI,2024-06-28,8525,efin_valuation_daily_get
+PSP,2024-06-28,7070,efin_valuation_daily_get
+KLINIQ,2024-06-28,9735,efin_valuation_daily_get
+SVI,2024-06-28,18410,efin_valuation_daily_get
+SVI,2024-12-30,15826,efin_valuation_daily_get
+SVI,2025-06-30,12596,efin_valuation_daily_get
+SVI,2025-12-30,15718,efin_valuation_daily_get
+GST,2025-06-30,8111,efin_valuation_daily_get
+SSP,2025-06-30,5418,efin_valuation_daily_get
+MC,2025-06-30,7603,efin_valuation_daily_get
+DUSIT,2025-06-30,6843,efin_valuation_daily_get
+NER,2025-06-30,7539,efin_valuation_daily_get
+KAMART,2025-06-30,9625,efin_valuation_daily_get
+PRG,2025-06-30,5417,efin_valuation_daily_get
+LANNA,2025-06-30,8085,efin_valuation_daily_get
+ILM,2025-06-30,6161,efin_valuation_daily_get

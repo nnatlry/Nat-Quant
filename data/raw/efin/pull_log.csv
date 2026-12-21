@@ -228,3 +228,11 @@ valuation_quarter/VNT,efin_valuation_quarter_get,"symbol=VNT,fiscal_year=2022,li
 valuation_quarter/SVH,efin_valuation_quarter_get,"symbol=SVH,fiscal_year=2022,limit_year=8",1,31,,2026-12-21T12:57:22Z
 valuation_quarter/BSRC,efin_valuation_quarter_get,"symbol=BSRC,fiscal_year=2025,limit_year=11",1,43,,2026-12-21T12:57:58Z
 valuation_quarter/SSC,efin_valuation_quarter_get,"symbol=SSC,fiscal_year=2024,limit_year=10",1,39,,2026-12-21T12:57:58Z
+valuation_quarter,efin_valuation_quarter_get,"symbol=TFMAMA fiscal_year=2026 limit_year=11 (listed 2017-10-16; missed by first screen)",1,39,39,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=CCET fiscal_year=2026 limit_year=11 (test-period screen)",1,43,43,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=MRDIYT fiscal_year=2026 limit_year=5 (listed 2025-11-05; test-period screen)",1,7,7,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=CREDIT fiscal_year=2026 limit_year=5 (listed 2024-02-09; test-period screen)",1,13,13,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SAPPE fiscal_year=2026 limit_year=5 (test-period screen; below 13.7b before 2022)",1,19,19,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SISB fiscal_year=2026 limit_year=5 (test-period screen)",1,19,19,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SKY fiscal_year=2026 limit_year=4 (test-period screen; never above review cutoff)",1,15,15,2026-12-21
+efin_screen,efin_valuation_daily_get,"to=D (latest-only); 29 test-period spot checks",1,29,29,2026-12-21

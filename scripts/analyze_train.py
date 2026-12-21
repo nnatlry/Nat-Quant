@@ -1,8 +1,10 @@
 """Train-period (2016-2022) evaluation of the quality and reversal signals.
 
-Usage: python scripts/build_quarterly.py && python scripts/analyze_train.py
-Reads data/processed/{signals_q,returns_q,set100_tri_approx}.csv.
-Writes data/processed/train_report.md plus CSVs of the series behind it.
+Usage: python scripts/build_quarterly.py [train|test] && python scripts/analyze_train.py [train|test]
+Reads data/processed/{signals_q,returns_q}{suffix}.csv and set100_tri_approx.csv.
+Writes data/processed/{period}_report.md plus a CSV of the series behind it.
+The test period uses exactly the same metrics and parameters (docs/FROZEN_CONFIG.md);
+only the input/output file names and the date check differ.
 Formation dates stop at 2022-09-30 (held to 2022-12-31): no test data.
 """
 import sys
@@ -14,23 +16,31 @@ import pandas as pd  # noqa: E402
 
 from natquant import backtest as B  # noqa: E402
 from natquant import quarterly as Q  # noqa: E402
-from natquant.config import PROCESSED, TRAIN_END  # noqa: E402
+from natquant.config import PROCESSED, TEST_LAST_FORMATION, TRAIN_END  # noqa: E402
 
 TOP_N = 20
 SIGNALS = ["quality", "quality_roe8med", "reversal"]
 
-sig = pd.read_csv(PROCESSED / "signals_q.csv", parse_dates=["qend"])
-rets = pd.read_csv(PROCESSED / "returns_q.csv", parse_dates=["qend"])
+PERIOD = sys.argv[1] if len(sys.argv) > 1 else "train"
+assert PERIOD in ("train", "test")
+SUFFIX = "" if PERIOD == "train" else "_test"
+
+sig = pd.read_csv(PROCESSED / f"signals_q{SUFFIX}.csv", parse_dates=["qend"])
+rets = pd.read_csv(PROCESSED / f"returns_q{SUFFIX}.csv", parse_dates=["qend"])
 tri = pd.read_csv(PROCESSED / "set100_tri_approx.csv")
 panel = Q.load_panel()
 
 qends = sorted(sig["qend"].unique())
-assert (pd.Period(max(qends), "Q") + 1).end_time.normalize() <= pd.Timestamp(TRAIN_END) + pd.offsets.QuarterEnd(0)
+if PERIOD == "train":
+    assert (pd.Period(max(qends), "Q") + 1).end_time.normalize() <= pd.Timestamp(TRAIN_END) + pd.offsets.QuarterEnd(0)
+else:
+    assert min(qends) >= pd.Timestamp(TRAIN_END) and max(qends) <= TEST_LAST_FORMATION
 bench = B.quarterly_benchmark(tri, qends)
 universe_ew = sig.groupby("qend")["fwd_return"].mean().rename("universe_ew")
 factors = B.build_factors(sig, rets, panel, bench)
 
-lines = ["# Train-period results (formation 2016-06-30 to 2022-09-30, 26 quarters)", "",
+lines = [f"# {PERIOD.capitalize()}-period results (formation {pd.Timestamp(min(qends)).date()} to "
+         f"{pd.Timestamp(max(qends)).date()}, {len(qends)} quarters)", "",
          "Returns are quarterly total-return proxies (see WORKLOG). Risk-free rate taken as 0.",
          f"Long-only portfolio: equal-weight top {TOP_N} of the top-100 universe, rebalanced quarterly, no costs.", ""]
 
@@ -92,7 +102,7 @@ for c in SIGNALS:
     lines.append("")
 
 lines += ["## Diagnostic: the two halves of quality", "",
-          "Not used to choose the signal (that would be fitting on train); reported to explain the result.", "",
+          "Not used to choose the signal (that would be fitting); reported to explain the result.", "",
           "| component | mean IC | IC t | Q1 | Q5 | Q5-Q1 (ann.) |", "|---|---|---|---|---|---|"]
 for c, label in [("z_roe", "ROE (high = high score)"), ("z_de", "D/E (low = high score)")]:
     ic = B.information_coefficient(sig, c)
@@ -107,10 +117,10 @@ lines += [f"| {k} | {v['mean']:.2%} | {v['std']:.2%} |" for k, v in fstats.iterr
 lines += ["", "Correlation of top-20 returns: quality vs reversal "
           f"{port_series['quality'].corr(port_series['reversal']):.2f}", ""]
 
-(PROCESSED / "train_report.md").write_text("\n".join(lines) + "\n")
+(PROCESSED / f"{PERIOD}_report.md").write_text("\n".join(lines) + "\n")
 out = pd.DataFrame({**{f"top{TOP_N}_{c}": s for c, s in port_series.items()},
                     **{f"ic_{c}": s for c, s in ic_series.items()},
                     "universe_ew": universe_ew, "benchmark": bench}).join(factors)
 out.index.name = "qend"
-out.to_csv(PROCESSED / "train_series_q.csv")
+out.to_csv(PROCESSED / f"{PERIOD}_series_q.csv")
 print("\n".join(lines))
