@@ -218,3 +218,6 @@ valuation_quarter/BBIK,efin_valuation_quarter_get,"symbol=BBIK,fiscal_year=2026,
 valuation_quarter/GLAND,efin_valuation_quarter_get,"symbol=GLAND,fiscal_year=2026,limit_year=12",1,46,,2026-12-21T12:55:25Z
 valuation_quarter/SAK,efin_valuation_quarter_get,"symbol=SAK,fiscal_year=2026,limit_year=12",1,26,,2026-12-21T12:55:52Z
 valuation_quarter/TCCC,efin_valuation_quarter_get,"symbol=TCCC,fiscal_year=2023,limit_year=9",1,34,,2026-12-21T12:55:52Z
+valuation_quarter/PS,efin_valuation_quarter_get,"symbol=PS,fiscal_year=2016,limit_year=2",1,7,,2026-12-21T12:56:13Z
+valuation_quarter/TF,efin_valuation_quarter_get,"symbol=TF,fiscal_year=2017,limit_year=3",1,10,,2026-12-21T12:56:13Z
+valuation_quarter/TPC,efin_valuation_quarter_get,"symbol=TPC,fiscal_year=2017,limit_year=3",1,7,,2026-12-21T12:56:13Z

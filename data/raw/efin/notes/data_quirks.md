@@ -545,3 +545,16 @@
 - 2017Q2 mcap พุ่งถึง 40.9b (ราคาพุ่งระยะสั้น) ไม่มีการเพิ่มทุน
 - ถูกเพิกถอน 2023-08-25 (tender offer) อยู่ในช่วง test
 - DY 9% ปี 2015 สูงจริงจากการจ่ายปันผลสูง แต่ยังควรตรวจกับ XD calendar
+
+## PS (Pruksa Real Estate)
+- ถูกเพิกถอน 2016-12-01 เพื่อแลกหุ้นเป็น PSH (holding restructure) มี mapping ใน restructure_map แล้ว
+- อยู่ใน universe 2016H1 เท่านั้น ต้องต่อ return PS→PSH ที่วันสลับ ห้ามนับเป็น delist
+
+## TF (President Foods / มาม่า)
+- ถูกเพิกถอน 2017-10-16 คาดว่าเป็นการรวมกิจการ TF+PR → TFMAMA แต่ยังไม่ได้ยืนยันจาก Efin (ต้องตรวจก่อนใส่ restructure_map)
+- ถ้า TFMAMA ไม่อยู่ใน candidates ให้ปิดสถานะ TF ที่ราคาสุดท้าย
+- mcap 28–40b, ROE ~15% คงที่, D/E ต่ำ
+
+## TPC (Thai Plastic and Chemicals)
+- ถูกเพิกถอน 2017-01-30 (SCG ทำ tender offer) อยู่ใน universe 2016H1–H2
+- งวดสุดท้าย 2016Q3 ถ้าใช้ใน rebalance 2016-12 ต้องปิดสถานะที่ราคา tender
