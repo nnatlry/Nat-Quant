@@ -216,3 +216,5 @@ valuation_quarter/NEX,efin_valuation_quarter_get,"symbol=NEX,fiscal_year=2026,li
 valuation_quarter/GOLD,efin_valuation_quarter_get,"symbol=GOLD,fiscal_year=2020,limit_year=6",1,22,,2026-12-21T12:54:57Z
 valuation_quarter/BBIK,efin_valuation_quarter_get,"symbol=BBIK,fiscal_year=2026,limit_year=12",1,23,,2026-12-21T12:55:25Z
 valuation_quarter/GLAND,efin_valuation_quarter_get,"symbol=GLAND,fiscal_year=2026,limit_year=12",1,46,,2026-12-21T12:55:25Z
+valuation_quarter/SAK,efin_valuation_quarter_get,"symbol=SAK,fiscal_year=2026,limit_year=12",1,26,,2026-12-21T12:55:52Z
+valuation_quarter/TCCC,efin_valuation_quarter_get,"symbol=TCCC,fiscal_year=2023,limit_year=9",1,34,,2026-12-21T12:55:52Z
