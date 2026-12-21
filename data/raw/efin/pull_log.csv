@@ -192,3 +192,7 @@ valuation_quarter,efin_valuation_quarter_get,"symbol=DITTO fiscal_year=2026 limi
 valuation_quarter,efin_valuation_quarter_get,"symbol=SCAP fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
 valuation_quarter,efin_valuation_quarter_get,"symbol=SGC fiscal_year=2026 limit_year=12",1,17,17,2026-12-21
 valuation_quarter,efin_valuation_quarter_get,"symbol=LPN fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=MAJOR fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=WORK fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SUPER fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=ORI fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
