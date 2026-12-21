@@ -11,3 +11,17 @@ stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Liste
 stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept; infra funds flagged is_fund=1),10,100,1158,2026-12-21T07:40:31Z
 stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept),11,100,1158,2026-12-21T07:40:47Z
 stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept),12,58,1158,2026-12-21T07:40:59Z
+mcap_latest,efin_valuation_scan,market=SET market_cap>1e9 sort=market_cap DESC limit=50,1,50,500,2026-12-21T07:41:43Z
+mcap_latest,efin_valuation_scan,market=SET market_cap>1e9 sort=market_cap DESC limit=50,2,50,500,2026-12-21T07:42:04Z
+mcap_latest,efin_valuation_scan,market=SET market_cap>1e9 sort=market_cap DESC limit=50,3,50,500,2026-12-21T07:42:21Z
+mcap_latest,efin_valuation_scan,market=SET market_cap>1e9 sort=market_cap DESC limit=50 (stopped at rank 200 ~7bn),4,50,500,2026-12-21T07:43:15Z
+valuation_quarter,efin_valuation_quarter_get,symbol=PTT fiscal_year=2026 limit_year=12,1,47,47,2026-12-21T07:44:12Z
+valuation_quarter,efin_valuation_quarter_get,symbol=DELTA fiscal_year=2026 limit_year=12,1,47,47,2026-12-21T07:45:05Z
+valuation_quarter,efin_valuation_quarter_get,symbol=ADVANC fiscal_year=2026 limit_year=12,1,47,47,2026-12-21T07:45:05Z
+valuation_quarter,efin_valuation_quarter_get,symbol=GULF fiscal_year=2026 limit_year=12 (new security listed 2025-04-01; pre-merger history under GULFI),1,8,8,2026-12-21T07:45:05Z
+valuation_quarter,efin_valuation_quarter_get,symbol=AOT fiscal_year=2026 limit_year=12,1,47,47,2026-12-21T07:45:39Z
+valuation_quarter,efin_valuation_quarter_get,symbol=KTB fiscal_year=2026 limit_year=12,1,47,47,2026-12-21T07:45:39Z
+valuation_quarter,efin_valuation_quarter_get,symbol=KBANK fiscal_year=2026 limit_year=12,1,47,47,2026-12-21T07:45:39Z
+valuation_quarter/PTTEP,efin_valuation_quarter_get,symbol=PTTEP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:46+00:00
+valuation_quarter/SCB,efin_valuation_quarter_get,symbol=SCB fiscal_year=2026 limit_year=12,1,19,,2026-12-21T07:46+00:00
+valuation_quarter/CPALL,efin_valuation_quarter_get,symbol=CPALL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:46+00:00
