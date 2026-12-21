@@ -1,0 +1,41 @@
+symbol,qend,close_start,close_end,price_return,source
+BJC,2016-06-30,39.12815,44.5,,efin_market_price_history_get end=2016-06-30/2016-09-30 period=5
+GL,2016-12-31,57.25,21.8,,efin_market_price_history_get end=2016-12-30/2017-03-31 period=5
+GL,2017-09-30,23.4,6.8,,efin_market_price_history_get end=2017-09-29/2017-12-29 period=5
+KTC,2017-12-31,18.6,30.7,,efin_market_price_history_get end=2017-12-29/2018-03-30 period=5
+SAWAD,2018-03-31,43.24288,22.16445,,efin_market_price_history_get end=2018-03-30/2018-06-29 period=5
+CBG,2018-12-31,30.75,54.25,,efin_market_price_history_get end=2018-12-28/2019-03-29 period=5
+GPSC,2019-09-30,70.25,85.75,,efin_market_price_history_get end=2019-09-30/2019-12-30 period=5
+TTB,2019-09-30,1.57,1.68,,efin_market_price_history_get end=2019-09-30/2019-12-30 period=5
+BAM,2019-12-31,18.1,20.0,,efin_market_price_history_get end=2019-12-30/2020-03-31 period=5
+SPRC,2019-12-31,10.7,4.42,,efin_market_price_history_get end=2019-12-30/2020-03-31 period=5
+PLANB,2019-12-31,7.42824,2.8931,,efin_market_price_history_get end=2019-12-30/2020-03-31 period=5
+PLANB,2020-03-31,2.8931,5.8644,,efin_market_price_history_get end=2020-03-31/2020-06-30 period=5
+JAS,2020-03-31,4.9,3.58,,efin_market_price_history_get end=2020-03-31/2020-06-30 period=5
+AEONTS,2020-03-31,98.75,108,,efin_market_price_history_get period=5 (adjusted close)
+TGH,2020-03-31,34.75,26,,efin_market_price_history_get period=5 (adjusted close); last trade 2020-03-26 (illiquid)
+DELTA,2020-06-30,5.375,15.65,,efin_market_price_history_get period=5 (adjusted close)
+DELTA,2020-09-30,15.65,48.6,,efin_market_price_history_get period=5 (adjusted close)
+DELTA,2020-12-31,48.6,29,,efin_market_price_history_get period=5 (adjusted close)
+DELTA,2021-03-31,29,57.8,,efin_market_price_history_get period=5 (adjusted close)
+DELTA,2022-06-30,33.3,65.4,,efin_market_price_history_get period=5 (adjusted close)
+HANA,2020-06-30,27.75,43.5,,efin_market_price_history_get period=5 (adjusted close)
+HANA,2021-12-31,88.5,48.75,,efin_market_price_history_get period=5 (adjusted close)
+IRPC,2020-09-30,1.92,3.72,,efin_market_price_history_get period=5 (adjusted close)
+BANPUU,2020-09-30,12.77385,24.22627,,efin_market_price_history_get period=5 (adjusted close); prices from current symbol BANPU (Efin has no history under BANPUU)
+BCH,2021-03-31,14.7,23.2,,efin_market_price_history_get period=5 (adjusted close)
+CPAXTT,2021-09-30,50.75,42,,efin_market_price_history_get period=5 (adjusted close); MAKRO-Lotus's share issue
+JMT,2021-09-30,43.47205,68.5,,efin_market_price_history_get period=5 (adjusted close)
+JMART,2021-09-30,39.5,57.5,,efin_market_price_history_get period=5 (adjusted close)
+COM7,2021-12-31,40.875,43,,efin_market_price_history_get period=5 (adjusted close)
+THG,2021-12-31,33.1376,74.0592,,efin_market_price_history_get period=5 (adjusted close)
+FORTH,2022-09-30,50.75,32.25,,efin_market_price_history_get period=5 (adjusted close)
+PS,2016-09-30,24.0,22.5,,efin_market_price_history_get (adjusted close); exit: 1:1 swap into PSH (listed 2016-12-01) so end close is PSH 2016-12-30
+TPC,2016-09-30,39.5,39.75,,"efin_market_price_history_get (adjusted close); exit: delisted 2017-01-30 (tender), end close 2016-12-30"
+BIGC,2017-06-30,223,198,,efin_market_price_history_get (adjusted close); exit: last trade 2017-09-27 before delisting 2017-09-28
+TF,2017-06-30,211,250,,efin_market_price_history_get (adjusted close); exit: close 2017-09-29 (delisted 2017-10-16)
+GLOW,2019-09-30,90,76.75,,efin_market_price_history_get (adjusted close); exit: last trade 2019-12-12 (GPSC tender was at 90 so this is conservative)
+ROBINS,2019-09-30,63.75,66,,efin_market_price_history_get (adjusted close); exit: still traded at 2019-12-30 but Efin has no 2019Q4 mcap (delisted 2020-02-20 into CRC)
+SCBB,2021-12-31,127,114,,efin_market_price_history_get (adjusted close); exit: SCBB has no price history in Efin so uses SCB (1:1 swap into SCBX)
+VNT,2021-12-31,38.5,34.25,,efin_market_price_history_get (adjusted close); exit: last trade 2022-03-11 (AGC tender)
+SVH,2022-09-30,476,430,,efin_market_price_history_get (adjusted close); exit: last trade 2022-12-07 before delisting 2022-12-08
