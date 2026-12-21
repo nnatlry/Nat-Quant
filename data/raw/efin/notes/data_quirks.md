@@ -106,3 +106,13 @@
 ## TRUE / TRUEE
 - Amalgamation with DTAC: old TRUE (now TRUEE in Efin) delisted 2023-03-01, new TRUE listed same day. Stitch via restructure_map.csv. The 2022Q4→2023Q1 mcap jump (161→290bn) is new shares issued to DTAC holders, NOT a return; return across the switch quarter must use price ratio or be set missing.
 - 2019Q4→2020Q1 D/E jump 3.2→6.1 is TFRS16 lease capitalisation (applies to many stocks in 2020Q1).
+
+## CPAXT / CPAXTT (formerly MAKRO)
+- Old security CPAXTT (MAKRO until 2022) delisted 2024-10-01; new CPAXT from 2024-10-01. Stitch via restructure_map.csv. CPAXT 2023Q4–2024Q3 rows duplicate CPAXTT fundamentals with no market data: use CPAXTT for those periods.
+- 2021Q4: Lotus's merger via share issue (mcap 244→444bn, D/E 2.0→1.0, ROE 32%→9%). Mcap jump is new shares, not return; ROE drop is real regime change. pbv 8–14x pre-2021 (MAKRO small equity) fine.
+
+## CRC
+- IPO 2020-02-20; 2020Q1 is first quarter with market data. ROE near zero 2020–2021 (COVID).
+
+## OR
+- IPO 2021-02-11. 2021 DY 0.3% (first dividend not yet in TTM).

@@ -81,3 +81,7 @@ valuation_quarter/GPSC,efin_valuation_quarter_get,symbol=GPSC fiscal_year=2026 l
 valuation_quarter/SPI,efin_valuation_quarter_get,symbol=SPI fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:03+00:00
 valuation_quarter/TRUE,efin_valuation_quarter_get,symbol=TRUE fiscal_year=2026 limit_year=4,1,15,,2026-12-21T08:04+00:00
 valuation_quarter/TRUEE,efin_valuation_quarter_get,symbol=TRUEE fiscal_year=2023 limit_year=9,1,32,,2026-12-21T08:04+00:00
+valuation_quarter/CPAXT,efin_valuation_quarter_get,symbol=CPAXT fiscal_year=2026 limit_year=4,1,11,,2026-12-21T08:05+00:00
+valuation_quarter/CPAXTT,efin_valuation_quarter_get,symbol=CPAXTT fiscal_year=2024 limit_year=10,1,38,,2026-12-21T08:05+00:00
+valuation_quarter/CRC,efin_valuation_quarter_get,symbol=CRC fiscal_year=2026 limit_year=7,1,27,,2026-12-21T08:05+00:00
+valuation_quarter/OR,efin_valuation_quarter_get,symbol=OR fiscal_year=2026 limit_year=6,1,23,,2026-12-21T08:05+00:00
