@@ -221,3 +221,6 @@ valuation_quarter/TCCC,efin_valuation_quarter_get,"symbol=TCCC,fiscal_year=2023,
 valuation_quarter/PS,efin_valuation_quarter_get,"symbol=PS,fiscal_year=2016,limit_year=2",1,7,,2026-12-21T12:56:13Z
 valuation_quarter/TF,efin_valuation_quarter_get,"symbol=TF,fiscal_year=2017,limit_year=3",1,10,,2026-12-21T12:56:13Z
 valuation_quarter/TPC,efin_valuation_quarter_get,"symbol=TPC,fiscal_year=2017,limit_year=3",1,7,,2026-12-21T12:56:13Z
+valuation_quarter/EARTH,efin_valuation_quarter_get,"symbol=EARTH,fiscal_year=2019,limit_year=5",1,10,,2026-12-21T12:56:54Z
+valuation_quarter/ROBINS,efin_valuation_quarter_get,"symbol=ROBINS,fiscal_year=2020,limit_year=6",1,19,,2026-12-21T12:56:54Z
+valuation_quarter/COL,efin_valuation_quarter_get,"symbol=COL,fiscal_year=2021,limit_year=7",1,23,,2026-12-21T12:56:54Z
