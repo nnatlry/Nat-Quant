@@ -85,3 +85,7 @@ valuation_quarter/CPAXT,efin_valuation_quarter_get,symbol=CPAXT fiscal_year=2026
 valuation_quarter/CPAXTT,efin_valuation_quarter_get,symbol=CPAXTT fiscal_year=2024 limit_year=10,1,38,,2026-12-21T08:05+00:00
 valuation_quarter/CRC,efin_valuation_quarter_get,symbol=CRC fiscal_year=2026 limit_year=7,1,27,,2026-12-21T08:05+00:00
 valuation_quarter/OR,efin_valuation_quarter_get,symbol=OR fiscal_year=2026 limit_year=6,1,23,,2026-12-21T08:05+00:00
+valuation_quarter/THAI,efin_valuation_quarter_get,symbol=THAI fiscal_year=2026 limit_year=12,1,46,,2026-12-21T08:05+00:00
+valuation_quarter/BANPU,efin_valuation_quarter_get,symbol=BANPU fiscal_year=2026 limit_year=12,1,4,,2026-12-21T08:05+00:00
+valuation_quarter/BANPUU,efin_valuation_quarter_get,symbol=BANPUU fiscal_year=2026 limit_year=12,1,45,,2026-12-21T08:06+00:00
+valuation_quarter/TOA,efin_valuation_quarter_get,symbol=TOA fiscal_year=2026 limit_year=12,1,40,,2026-12-21T08:06+00:00
