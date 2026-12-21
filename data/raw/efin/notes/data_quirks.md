@@ -171,3 +171,17 @@
 
 ## TASCO
 - 2015Q1 pbv 22.8 is a glitch. In 2015 mcap rose from 16bn to 62bn, partly from a capital increase (not only price), and ROE was 50–62% in 2015–2016. Before using it, check TASCO's top-100 status against the point-in-time ranking.
+
+## AEONTS
+- ปีบัญชีสิ้นสุด ก.พ. → Efin ติดป้าย year/quarter ตามปีบัญชี; ใน CSV คอลัมน์ q ถูกคำนวณใหม่ตามไตรมาสปฏิทินของ fin_state (เหมือน BTS). Lag ให้นับจากเดือน fin_state (fin_state เดือน ก.พ. = ปีบัญชี → lag 3 เดือน)
+- fin_state 2014-05 ถึง 2015-11 เป็นวันที่ 20 (ไม่ใช่สิ้นเดือน) และ 2020-06-01 แทน 2020-05-31 — ใช้ได้ตามไตรมาสปฏิทิน
+- ROE ช่วง 2016-02 ถึง 2016-11 ≈ 0 (-0.68 ถึง 1.23) ขัดกับ net margin ~14% และ pe_status=profit → น่าจะเป็นข้อมูลผิด (TTM ของ Efin พัง) ให้ถือเป็น missing หรือคำนวณ ROE เอง
+- เป็นสินเชื่อบุคคล (FIN) D/E 2–5 เชิงโครงสร้าง → ใช้ D/E แบบ sector-neutral
+## ICHI
+- mcap ลดลงแรงช่วง 2018Q4–2019Q1 (3.9–4.7 พันล้าน) และ 2020Q1 (5.2 พันล้าน) — เป็นราคาจริง ไม่ใช่ corporate action
+## PB
+- ไม่มี quirk สำคัญ; mcap กระโดด 2016Q2 (+26%) เป็นราคาจริง
+## BAM
+- IPO 2019-12-16; งวด 2018Q4, 2019Q3 ไม่มีค่าตลาด (ก่อน listing) → ห้ามใช้สร้าง universe/return ก่อน 2019Q4. ไม่มีงวด 2019Q1–Q2 ในข้อมูล
+- ROE 2019 (12–17%) สูงผิดปกติเทียบหลัง IPO (3–7%) — equity ก่อน IPO ต่ำกว่า; และ DY=0 ในงวดแรก (เหมือนหุ้นใหม่อื่น) → ใช้ XD calendar
+- บริหารสินทรัพย์ด้อยคุณภาพ (FIN) D/E ~2 เชิงโครงสร้าง → sector-neutral
