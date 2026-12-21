@@ -1,0 +1,13 @@
+dataset,tool,params,page,result_count,total_count,pulled_at
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (MF rows AN-*/ASCO/ASPS Unlisted omitted),1,100,1158,2026-12-21T07:35:46Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (MF sector rows omitted),2,100,1158,2026-12-21T07:36:23Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (only Listed or delisted>=2016 kept; MF rows omitted),3,100,1158,2026-12-21T07:37:01Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (only Listed or delisted>=2016 kept; MF rows omitted),4,100,1158,2026-12-21T07:37:22Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (only non-fund Listed or delisted>=2016 kept from here on),5,100,1158,2026-12-21T07:37:47Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept),6,100,1158,2026-12-21T07:38:05Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept),7,100,1158,2026-12-21T07:38:28Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept),8,100,1158,2026-12-21T07:39:56Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept),9,100,1158,2026-12-21T07:40:14Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept; infra funds flagged is_fund=1),10,100,1158,2026-12-21T07:40:31Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept),11,100,1158,2026-12-21T07:40:47Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept),12,58,1158,2026-12-21T07:40:59Z
