@@ -133,3 +133,5 @@ valuation_quarter/SAUCE,efin_valuation_quarter_get,symbol=SAUCE fiscal_year=2026
 valuation_quarter/TIPH,efin_valuation_quarter_get,symbol=TIPH fiscal_year=2026 limit_year=12,1,21,,2026-12-21T08:25+00:00
 valuation_quarter/TIP,efin_valuation_quarter_get,symbol=TIP fiscal_year=2021 limit_year=7,1,26,,2026-12-21T08:27+00:00
 valuation_quarter/TPIPL,efin_valuation_quarter_get,symbol=TPIPL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:27+00:00
+valuation_quarter/FPT,efin_valuation_quarter_get,symbol=FPT fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:29+00:00
+valuation_quarter/SGP,efin_valuation_quarter_get,symbol=SGP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:29+00:00
