@@ -97,3 +97,7 @@ valuation_quarter/CK,efin_valuation_quarter_get,symbol=CK fiscal_year=2026 limit
 valuation_quarter/AMATA,efin_valuation_quarter_get,symbol=AMATA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:09+00:00
 valuation_quarter/BCH,efin_valuation_quarter_get,symbol=BCH fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:10+00:00
 valuation_quarter/STA,efin_valuation_quarter_get,symbol=STA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:10+00:00
+valuation_quarter/BTS,efin_valuation_quarter_get,symbol=BTS fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:11+00:00
+valuation_quarter/AP,efin_valuation_quarter_get,symbol=AP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:11+00:00
+valuation_quarter/RAM,efin_valuation_quarter_get,symbol=RAM fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:12+00:00
+valuation_quarter/TVO,efin_valuation_quarter_get,symbol=TVO fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:12+00:00
