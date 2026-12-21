@@ -163,3 +163,5 @@ valuation_quarter/BIGC,efin_valuation_quarter_get,symbol=BIGC fiscal_year=2018 l
 valuation_quarter/HEMRAJ,efin_valuation_quarter_get,symbol=HEMRAJ fiscal_year=2018 limit_year=4,1,4,,2026-12-21T08:30+00:00
 valuation_quarter/CIMBT,efin_valuation_quarter_get,symbol=CIMBT fiscal_year=2026 limit_year=12,1,46,,2026-12-21T08:31+00:00
 valuation_quarter/TTA,efin_valuation_quarter_get,symbol=TTA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:31+00:00
+valuation_quarter/JAS,efin_valuation_quarter_get,symbol=JAS fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:32+00:00
+valuation_quarter/KEX,efin_valuation_quarter_get,symbol=KEX fiscal_year=2025 limit_year=7,1,21,,2026-12-21T08:32+00:00
