@@ -196,3 +196,7 @@ valuation_quarter,efin_valuation_quarter_get,"symbol=MAJOR fiscal_year=2026 limi
 valuation_quarter,efin_valuation_quarter_get,"symbol=WORK fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
 valuation_quarter,efin_valuation_quarter_get,"symbol=SUPER fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
 valuation_quarter,efin_valuation_quarter_get,"symbol=ORI fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=UNIQ fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=RS fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=ONEE fiscal_year=2026 limit_year=12",1,23,23,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=BEAUTY fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
