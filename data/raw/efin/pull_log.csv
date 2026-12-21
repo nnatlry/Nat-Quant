@@ -57,3 +57,7 @@ valuation_quarter/OSP,efin_valuation_quarter_get,symbol=OSP fiscal_year=2026 lim
 valuation_quarter/MTC,efin_valuation_quarter_get,symbol=MTC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:56+00:00
 valuation_quarter/TU,efin_valuation_quarter_get,symbol=TU fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:56+00:00
 valuation_quarter/BCP,efin_valuation_quarter_get,symbol=BCP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:56+00:00
+valuation_quarter/CENTEL,efin_valuation_quarter_get,symbol=CENTEL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:57+00:00
+valuation_quarter/TFG,efin_valuation_quarter_get,symbol=TFG fiscal_year=2026 limit_year=12,1,46,,2026-12-21T07:57+00:00
+valuation_quarter/SPRC,efin_valuation_quarter_get,symbol=SPRC fiscal_year=2026 limit_year=12,1,45,,2026-12-21T07:57+00:00
+valuation_quarter/ITC,efin_valuation_quarter_get,symbol=ITC fiscal_year=2026 limit_year=12,1,17,,2026-12-21T07:57+00:00
