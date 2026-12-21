@@ -129,3 +129,7 @@ valuation_quarter/ERW,efin_valuation_quarter_get,symbol=ERW fiscal_year=2026 lim
 valuation_quarter/BCT,efin_valuation_quarter_get,symbol=BCT fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:21+00:00
 valuation_quarter/PR9,efin_valuation_quarter_get,symbol=PR9 fiscal_year=2026 limit_year=12,1,35,,2026-12-21T08:23+00:00
 valuation_quarter/EPG,efin_valuation_quarter_get,symbol=EPG fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:23+00:00
+valuation_quarter/SAUCE,efin_valuation_quarter_get,symbol=SAUCE fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:25+00:00
+valuation_quarter/TIPH,efin_valuation_quarter_get,symbol=TIPH fiscal_year=2026 limit_year=12,1,21,,2026-12-21T08:25+00:00
+valuation_quarter/TIP,efin_valuation_quarter_get,symbol=TIP fiscal_year=2021 limit_year=7,1,26,,2026-12-21T08:27+00:00
+valuation_quarter/TPIPL,efin_valuation_quarter_get,symbol=TPIPL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:27+00:00
