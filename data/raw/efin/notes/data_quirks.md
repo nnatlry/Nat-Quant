@@ -130,3 +130,13 @@
 
 ## TOA
 - IPO on 2017-10-10. Before the IPO, ROE is very high (81–315%) and D/E is high (pre-IPO capital structure). There is no market data, so it never enters the universe before 2018, but the 2017Q3 ROE still affects TTM/lag calculations: start using fundamentals from 2017Q4.
+
+## BKI (old security of BKIH)
+- Delisted 2024-06-18 (holding-company restructure into BKIH). Data runs 2015Q1–2024Q1. Insurer: D/E of 0.7–1.3 is structural.
+- 2022Q1–Q4 ROE is negative (COVID insurance claims).
+
+## BKIH
+- Listed 2024-06-18 (replacing BKI). Data from 2024Q2 onward. DY = 0 for 2024Q2–Q4 because the new security had paid no dividend yet in its first 12 months, not because there was no dividend (BKI paid as usual).
+
+## SPALI
+- DY = 0 for 2018Q1–Q4 although SPALI paid dividends every year. This is probably an Efin data gap: use the XD calendar instead of DY.
