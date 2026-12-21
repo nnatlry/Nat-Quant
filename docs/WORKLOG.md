@@ -159,3 +159,51 @@ Nat ไม่ได้ตอบการ์ดเรื่องวิธีค�
 
 ### เครื่องมือ AI
 ใช้ Claude ช่วยดึงข้อมูลผ่าน Efin connector และเขียนโค้ด กลุ่มควรอ่านและเข้าใจโค้ดทุกบรรทัดก่อนส่ง
+
+---
+
+## 21 ธ.ค. 2026: เติม reversal ที่ขาด
+
+- หุ้น 17 จุดที่ mcap กระโดดในไตรมาสก่อนเข้า universe (เช่น STA, TQM, SUPER ช่วงปี 2020 และ PTG, GL ช่วงปี 2016) ดึงราคาจริงด้วย `efin_market_price_history_get` 2 วันต่อจุด แล้วใส่ใน `return_overrides.csv`
+- KSL/AEONTS ใช้ราคา ณ สิ้นไตรมาสปฏิทิน
+- ตอนนี้ reversal มีครบ 97–100% ส่วนที่ขาดเหลือเฉพาะหุ้นเพิ่ง IPO หรือเพิ่งจดทะเบียนใหม่
+
+## 21 ธ.ค. 2026: สร้าง main และเปิด PR
+
+- repo ยังไม่มี branch ฐาน Nat อนุญาตผ่านการ์ดให้สร้าง `main` เป็น commit ว่าง แล้ว merge เข้า branch งาน (allow-unrelated-histories) จากนั้นเปิด PR #1
+
+---
+
+## 21 ธ.ค. 2026: ประเมินผลช่วง train (`scripts/analyze_train.py`)
+
+รัน: `python scripts/build_quarterly.py && python scripts/analyze_train.py` ผลอยู่ที่ `data/processed/train_report.md` และ `train_series_q.csv`
+(`src/natquant/backtest.py`)
+
+**วิธี**
+- พอร์ต long-only: เลือก top 20 ตามสัญญาณจาก universe 100 ตัว ถ่วงน้ำหนักเท่ากัน rebalance ทุกไตรมาส ยังไม่หักต้นทุน
+- benchmark: SET100 TRI แบบประมาณ ใช้ค่า ณ วันทำการสุดท้ายของไตรมาส
+- วัดผล: ผลตอบแทนต่อปี, excess, Sharpe (rf = 0), tracking error, IR, max drawdown, turnover, rank IC รายไตรมาส, quintile spread
+- regression: active return = alpha + SMB + HML + MOM + MKT ใช้ Newey-West (lag 1) ทำเองด้วย numpy ไม่เพิ่ม dependency
+  - SMB = เล็ก 30% ลบใหญ่ 30% ตาม mcap ภายใน universe
+  - **HML ใช้ dividend yield แทน B/P** เพราะไม่ได้เก็บ P/BV ตอนดึง (ถ้าต้องการ B/P จริงต้องดึง `efin_valuation_quarter_get` ซ้ำ 212 ครั้ง)
+  - MOM = ผลตอบแทนจาก 4 ไตรมาสก่อนถึง 1 ไตรมาสก่อน (แนวเดียวกับ 12-1 เดือน)
+  - MKT = benchmark (rf = 0 เป็นข้อจำกัด)
+
+**ผล (26 ไตรมาส, 2016-06 ถึง 2022-12)**
+
+| | Quality top 20 | Quality (ROE 8Q median) | Reversal top 20 | Universe EW | SET100 TRI |
+|---|---|---|---|---|---|
+| ผลตอบแทนต่อปี | 3.8% | 4.3% | 9.8% | 6.2% | 4.5% |
+| excess ต่อปี | −0.7% | −0.2% | +5.3% | +1.7% | |
+| IR | −0.06 | −0.03 | 0.49 | 0.34 | |
+| mean IC (t) | 0.01 (0.19) | 0.01 (0.20) | 0.03 (0.69) | | |
+| alpha ต่อปี (t) | 1.2% (0.44) | 2.3% (0.71) | 5.7% (1.33) | | |
+| turnover ต่อไตรมาส | 22% | 16% | 83% | | |
+
+**สรุปตรงไปตรงมา**
+- Quality **ไม่มี alpha ที่มีนัยสำคัญในช่วง train** IC เกือบ 0 และ quintile สูงสุดได้ผลตอบแทนต่ำกว่าต่ำสุด
+- เมื่อแยกองค์ประกอบ ROE สูงให้ผลบวกเล็กน้อย (Q5−Q1 +1.4% ต่อปี) แต่ **D/E ต่ำให้ผลลบ (−6.1% ต่อปี)** หุ้นหนี้ต่ำแพ้ในช่วงนี้ ทำให้คะแนนรวมไม่ทำงาน
+  ใช้เป็นคำอธิบายเท่านั้น ถ้าเปลี่ยนสูตรตามผลนี้จะเป็นการ fit กับ train
+- Reversal ดูดีกว่า (excess +5.3% ต่อปี) แต่ t-stat ราว 0.7–1.3 ยังไม่มีนัยสำคัญ และ turnover สูงมาก ถ้าหักต้นทุนผลจะลดลงมาก
+- ทั้งสองพอร์ตมี SMB loading บวกชัด (0.45–0.6) เพราะ top 20 แบบถ่วงเท่ากันเอียงไปทางหุ้นเล็กกว่า benchmark ที่ถ่วงตาม mcap
+- ยังไม่ได้แตะช่วง test การเลือก configuration สุดท้ายเป็นการตัดสินใจของกลุ่ม
