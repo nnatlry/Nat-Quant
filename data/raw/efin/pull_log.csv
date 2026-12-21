@@ -89,3 +89,7 @@ valuation_quarter/THAI,efin_valuation_quarter_get,symbol=THAI fiscal_year=2026 l
 valuation_quarter/BANPU,efin_valuation_quarter_get,symbol=BANPU fiscal_year=2026 limit_year=12,1,4,,2026-12-21T08:05+00:00
 valuation_quarter/BANPUU,efin_valuation_quarter_get,symbol=BANPUU fiscal_year=2026 limit_year=12,1,45,,2026-12-21T08:06+00:00
 valuation_quarter/TOA,efin_valuation_quarter_get,symbol=TOA fiscal_year=2026 limit_year=12,1,40,,2026-12-21T08:06+00:00
+valuation_quarter/BKI,efin_valuation_quarter_get,symbol=BKI fiscal_year=2026 limit_year=12,1,37,,2026-12-21T08:07+00:00
+valuation_quarter/MEGA,efin_valuation_quarter_get,symbol=MEGA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:07+00:00
+valuation_quarter/BKIH,efin_valuation_quarter_get,symbol=BKIH fiscal_year=2026 limit_year=3,1,10,,2026-12-21T08:08+00:00
+valuation_quarter/SPALI,efin_valuation_quarter_get,symbol=SPALI fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:08+00:00
