@@ -178,3 +178,7 @@ valuation_quarter/TQM,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,
 valuation_quarter/SINGER,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
 valuation_quarter/PSH,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,40,,2026-12-21
 valuation_quarter/AAV,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
+valuation_quarter/RBF,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,31,,2026-12-21
+valuation_quarter/FORTH,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
+valuation_quarter/AAI,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,18,,2026-12-21
+valuation_quarter/SUC,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
