@@ -1,6 +1,7 @@
-"""Build the quarterly research tables (train period only).
+"""Build the quarterly research tables.
 
-Usage: python scripts/build_quarterly.py
+Usage: python scripts/build_quarterly.py          # train (default)
+       python scripts/build_quarterly.py test     # test, files get a _test suffix
 Writes to data/processed/:
     universe_q.csv     top-100 lists at each June / December review
     returns_q.csv      next-quarter total-return proxy per stock
@@ -18,9 +19,19 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 import pandas as pd  # noqa: E402
 
 from natquant import quarterly as Q  # noqa: E402
-from natquant.config import PROCESSED, RAW_EFIN, TRAIN_END  # noqa: E402
+from natquant.config import PROCESSED, RAW_EFIN, TEST_LAST_FORMATION, TRAIN_END  # noqa: E402
 
-FIRST_FORMATION = pd.Timestamp("2016-06-30")
+PERIOD = sys.argv[1] if len(sys.argv) > 1 else "train"
+if PERIOD == "train":
+    FIRST_FORMATION = pd.Timestamp("2016-06-30")
+    LAST_FORMATION = (pd.Period(TRAIN_END, "Q") - 1).end_time.normalize()
+    SUFFIX = ""
+elif PERIOD == "test":
+    FIRST_FORMATION = pd.Timestamp("2022-12-31")
+    LAST_FORMATION = TEST_LAST_FORMATION
+    SUFFIX = "_test"
+else:
+    raise SystemExit("period must be train or test")
 
 panel = Q.load_panel()
 ovr_path = RAW_EFIN / "return_overrides.csv"
@@ -28,9 +39,9 @@ overrides = pd.read_csv(ovr_path) if ovr_path.exists() else None
 
 univ = Q.universe(panel)
 members = Q.drop_untradable(Q.membership(univ), panel)
-last_formation = (pd.Period(TRAIN_END, "Q") - 1).end_time.normalize()
+last_formation = LAST_FORMATION
 members = members[(members["qend"] >= FIRST_FORMATION) & (members["qend"] <= last_formation)]
-univ = univ[univ["review_qend"] <= last_formation]
+univ = univ[(univ["review_qend"] <= last_formation) & (univ["review_qend"] >= FIRST_FORMATION - pd.offsets.QuarterEnd(1))]
 
 rets = Q.quarter_returns(panel, overrides)
 rets = rets[rets["qend"] <= last_formation]
@@ -45,9 +56,9 @@ sig = sig.merge(rets[["symbol", "qend", "total_return", "jump", "exit"]].rename(
     columns={"total_return": "fwd_return"}), on=["qend", "symbol"], how="left")
 
 PROCESSED.mkdir(parents=True, exist_ok=True)
-univ.to_csv(PROCESSED / "universe_q.csv", index=False)
-rets.to_csv(PROCESSED / "returns_q.csv", index=False)
-sig.sort_values(["qend", "symbol"]).to_csv(PROCESSED / "signals_q.csv", index=False)
+univ.to_csv(PROCESSED / f"universe_q{SUFFIX}.csv", index=False)
+rets.to_csv(PROCESSED / f"returns_q{SUFFIX}.csv", index=False)
+sig.sort_values(["qend", "symbol"]).to_csv(PROCESSED / f"signals_q{SUFFIX}.csv", index=False)
 
 by_q = sig.groupby("qend").agg(
     members=("symbol", "size"),
@@ -66,6 +77,6 @@ lines = [
     "flagged market-cap jumps among members (need a price override):",
     sig.loc[sig["jump"].fillna(False).astype(bool), ["qend", "symbol"]].to_string(index=False),
 ]
-(PROCESSED / "checks_q.txt").write_text("\n".join(lines) + "\n")
+(PROCESSED / f"checks_q{SUFFIX}.txt").write_text("\n".join(lines) + "\n")
 print("\n".join(lines[:4]))
 print(by_q.describe().loc[["min", "mean", "max"]].to_string())
