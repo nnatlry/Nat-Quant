@@ -6,7 +6,7 @@ Rebalanced quarterly on a point-in-time top-100-by-market-cap universe that incl
 
 - Signal definition and rationale: [`docs/SIGNAL.md`](docs/SIGNAL.md)
 - Locked configuration: [`docs/FROZEN_CONFIG.md`](docs/FROZEN_CONFIG.md)
-- Results: [`docs/results/`](docs/results/) (train, test, theme C extras)
+- Results: [`docs/results/`](docs/results/) (train, test, theme C extras, costs/configurations/risk)
 - Working log, every step and decision (Thai): [`docs/WORKLOG.md`](docs/WORKLOG.md)
 
 ## Reproduce every number
@@ -20,7 +20,7 @@ pip install -r requirements.txt
 ./run_all.sh
 ```
 
-`run_all.sh` runs the steps below in order, runs the unit tests, then compares the three reports it
+`run_all.sh` runs the steps below in order, runs the unit tests, then compares the four reports it
 just wrote in `data/processed/` with the committed copies in `docs/results/`. It prints `match` for
 each and exits non-zero if any number differs. A full run takes about 10 seconds.
 
@@ -32,7 +32,8 @@ each and exits non-zero if any number differs. A full run takes about 10 seconds
 | 4 | `python scripts/build_quarterly.py test` | the same files with suffix `_test` |
 | 5 | `python scripts/analyze_train.py test` | `test_report.md`, `test_series_q.csv` |
 | 6 | `python scripts/theme_c_extras.py` | `theme_c_extras.md` |
-| 7 | `pytest -q` | 14 unit tests |
+| 7 | `python scripts/robustness.py` | `robustness_report.md`, `robustness_series_q.csv` |
+| 8 | `pytest -q` | 19 unit tests |
 
 `data/processed/` is not committed; it is rebuilt by the steps above.
 
@@ -88,6 +89,7 @@ cap-weighted return of the universe tracks this benchmark with a correlation of 
 | `src/natquant/config.py` | paths and split dates |
 | `src/natquant/setsmart.py`, `benchmark.py` | SETSMART reader, TRI approximation |
 | `src/natquant/quarterly.py` | panel, publication lag, universe, return proxy and overrides, signals |
+| `src/natquant/robustness.py` | portfolio weights with drift-adjusted turnover and costs, break-even cost, Deflated Sharpe, VaR/ES, relative drawdown, kill rule |
 | `src/natquant/backtest.py` | quintiles, IC, top-N portfolio, factors, Newey-West OLS, performance, multiple-testing hurdles |
 | `src/natquant/universe.py`, `total_return.py`, `checks.py`, `efin_cache.py` | from the earlier monthly design; not used by the pipeline (`universe.py` and `total_return.py` are still unit-tested) |
 | `tests/` | publication lag, fiscal-year changes, jumps and exits, membership, look-ahead, OLS, turnover, hurdles |
