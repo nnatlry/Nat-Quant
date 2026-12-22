@@ -22,7 +22,7 @@ pip install -r requirements.txt
 
 `run_all.sh` runs the steps below in order, runs the unit tests, then compares the three reports it
 just wrote in `data/processed/` with the committed copies in `docs/results/`. It prints `match` for
-each and exits non-zero if any number differs. A full run takes under a minute.
+each and exits non-zero if any number differs. A full run takes about 10 seconds.
 
 | Step | Command | Output in `data/processed/` |
 |---|---|---|
@@ -89,4 +89,5 @@ cap-weighted return of the universe tracks this benchmark with a correlation of 
 | `src/natquant/setsmart.py`, `benchmark.py` | SETSMART reader, TRI approximation |
 | `src/natquant/quarterly.py` | panel, publication lag, universe, return proxy and overrides, signals |
 | `src/natquant/backtest.py` | quintiles, IC, top-N portfolio, factors, Newey-West OLS, performance, multiple-testing hurdles |
+| `src/natquant/universe.py`, `total_return.py`, `checks.py`, `efin_cache.py` | from the earlier monthly design; not used by the pipeline (`universe.py` and `total_return.py` are still unit-tested) |
 | `tests/` | publication lag, fiscal-year changes, jumps and exits, membership, look-ahead, OLS, turnover, hurdles |
