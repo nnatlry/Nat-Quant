@@ -45,5 +45,3 @@ pytest -q
 
 Copies of the reports are kept in `docs/results/` (`data/processed/` is not committed).
 
-## AI assistance
-The data pulls, code, analyses and draft documents in this repository were produced with Claude (Anthropic) at the group's request; see `docs/WORKLOG.md`. Group members should review and understand every part before submission.
