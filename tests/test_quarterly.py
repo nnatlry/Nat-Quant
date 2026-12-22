@@ -131,3 +131,17 @@ def test_monotonicity_and_residual_ic():
     assert B.information_coefficient(sig, "a").iloc[0] > 0.5
     assert abs(B.residual_ic(sig, "a", "b").iloc[0]) < 0.15
     assert abs(B.signal_rank_correlation(sig, "b", "b").iloc[0] - 1) < 1e-9
+
+
+def test_newey_west_matches_statsmodels():
+    import numpy as np
+    import pandas as pd
+    import statsmodels.api as sm
+    from natquant import backtest as B
+    rng = np.random.default_rng(3)
+    X = pd.DataFrame(rng.normal(size=(40, 3)), columns=["a", "b", "c"])
+    y = pd.Series(0.01 + X @ [0.5, -0.2, 0.1] + rng.normal(scale=0.3, size=40))
+    mine = B.ols_newey_west(y, X, lags=1)
+    lib = sm.OLS(y, sm.add_constant(X)).fit(cov_type="HAC", cov_kwds={"maxlags": 1, "use_correction": True})
+    assert np.allclose(mine["coef"].to_numpy(), lib.params.to_numpy(), atol=1e-12)
+    assert np.allclose(mine["se"].to_numpy(), lib.bse.to_numpy(), atol=1e-12)
