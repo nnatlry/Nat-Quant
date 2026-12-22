@@ -107,3 +107,27 @@ def test_top_n_turnover_and_newey_west_ols():
     y = 0.01 + 0.5 * x + pd.Series(rng.normal(scale=0.01, size=200))
     t = B.ols_newey_west(y, x.to_frame("x"))
     assert abs(t.loc["alpha", "coef"] - 0.01) < 0.005 and abs(t.loc["x", "coef"] - 0.5) < 0.01
+
+
+def test_multiple_testing_thresholds():
+    from natquant import backtest as B
+    assert abs(B.t_critical(0.05) - 1.95996) < 1e-4
+    assert abs(B.t_critical(0.05, df=10) - 2.22814) < 1e-3   # textbook t table
+    assert abs(B.bonferroni_threshold(3) - 2.39398) < 1e-4
+
+
+def test_monotonicity_and_residual_ic():
+    import numpy as np
+    import pandas as pd
+    from natquant import backtest as B
+    m = B.monotonicity(pd.Series([0.01, 0.02, 0.015, 0.03, 0.04]))
+    assert m["breaks"] == 1 and not m["monotone_up"] and abs(m["rank_corr"] - 0.9) < 1e-9
+    rng = np.random.default_rng(0)
+    n = 400
+    ctrl = rng.normal(size=n)
+    sig = pd.DataFrame({"qend": "2020-03-31", "a": ctrl + rng.normal(size=n), "b": ctrl,
+                        "fwd_return": ctrl})
+    # a predicts returns only through the control, so its residual IC is about zero
+    assert B.information_coefficient(sig, "a").iloc[0] > 0.5
+    assert abs(B.residual_ic(sig, "a", "b").iloc[0]) < 0.15
+    assert abs(B.signal_rank_correlation(sig, "b", "b").iloc[0] - 1) < 1e-9

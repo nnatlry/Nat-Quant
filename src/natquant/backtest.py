@@ -10,6 +10,9 @@ total return over the following quarter) plus a benchmark return series.
 * ``build_factors``  market, size, value (dividend-yield proxy), momentum
 * ``ols_newey_west``  regression with HAC standard errors
 * ``performance``  annualised summary statistics
+* ``signal_rank_correlation`` / ``residual_ic``  overlap with a comparison signal
+* ``monotonicity``  are quintile returns ordered by signal rank?
+* ``t_critical`` / ``bonferroni_threshold``  multiple-testing hurdles
 """
 from __future__ import annotations
 
@@ -150,3 +153,71 @@ def performance(ret: pd.Series, bench: pd.Series | None = None) -> dict:
         out["info_ratio"] = active.mean() / active.std() * np.sqrt(PERIODS_PER_YEAR)
         out["hit_rate"] = (active > 0).mean()
     return out
+
+
+def signal_rank_correlation(sig: pd.DataFrame, a: str, b: str) -> pd.Series:
+    """Spearman correlation between two signals across members, per date."""
+    d = sig.dropna(subset=[a, b])
+    return d.groupby("qend").apply(
+        lambda g: g[a].rank().corr(g[b].rank()), include_groups=False).rename(f"rho_{a}_{b}")
+
+
+def residual_ic(sig: pd.DataFrame, col: str, control: str) -> pd.Series:
+    """IC of the part of ``col`` not explained by ``control``.
+
+    Each date: rank both signals, regress rank(col) on rank(control) by OLS,
+    then take the Spearman correlation of the residual with next-quarter return.
+    """
+    d = sig.dropna(subset=[col, control, "fwd_return"])
+
+    def one(g: pd.DataFrame) -> float:
+        y = g[col].rank().to_numpy()
+        x = g[control].rank().to_numpy()
+        xc = x - x.mean()
+        beta = (xc @ (y - y.mean())) / (xc @ xc)
+        resid = pd.Series(y - y.mean() - beta * xc, index=g.index)
+        return resid.rank().corr(g["fwd_return"].rank())
+
+    return d.groupby("qend").apply(one, include_groups=False).rename(f"ric_{col}_{control}")
+
+
+def monotonicity(means: pd.Series) -> dict:
+    """Summarise whether quintile means (Q1..Qn, in order) rise with the signal.
+
+    rank_corr: Spearman correlation between quintile number and mean return
+    (+1 = perfectly increasing). breaks: adjacent pairs where the mean falls.
+    """
+    m = means.to_numpy()
+    q = np.arange(1, len(m) + 1)
+    rank_corr = float(pd.Series(q).corr(pd.Series(m).rank()))
+    breaks = int((np.diff(m) < 0).sum())
+    return {"rank_corr": rank_corr, "breaks": breaks, "monotone_up": breaks == 0,
+            "top_minus_bottom": float(m[-1] - m[0])}
+
+
+def _t_cdf(x: float, df: int) -> float:
+    """Student-t CDF by numerical integration of the density (no scipy)."""
+    from math import gamma, pi, sqrt
+    c = gamma((df + 1) / 2) / (sqrt(df * pi) * gamma(df / 2))
+    grid = np.linspace(0.0, abs(x), 20001)
+    dens = c * (1 + grid ** 2 / df) ** (-(df + 1) / 2)
+    half = float(np.sum((dens[1:] + dens[:-1]) / 2 * np.diff(grid)))
+    return 0.5 + half if x >= 0 else 0.5 - half
+
+
+def t_critical(alpha_two_sided: float, df: int | None = None) -> float:
+    """Two-sided critical value: normal if ``df`` is None, otherwise Student t."""
+    from statistics import NormalDist
+    target = 1 - alpha_two_sided / 2
+    if df is None:
+        return NormalDist().inv_cdf(target)
+    lo, hi = 0.0, 50.0
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if _t_cdf(mid, df) < target else (lo, mid)
+    return (lo + hi) / 2
+
+
+def bonferroni_threshold(n_tests: int, alpha: float = 0.05, df: int | None = None) -> float:
+    """|t| needed for family-wise significance ``alpha`` over ``n_tests`` tests."""
+    return t_critical(alpha / n_tests, df)
