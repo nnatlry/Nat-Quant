@@ -269,3 +269,28 @@ Nat ไม่ได้ตอบการ์ดเรื่องวิธีค�
 
 - Nat ตัดสินใจไม่ค้นหา factor อื่นเพิ่ม ใช้ Quality เป็นสัญญาณหลักและ reversal เป็นตัวเปรียบเทียบตามเดิม แล้วรายงานผลตามจริง
 - ผลที่ส่ง: ตาราง train/test ข้างบน, `docs/results/train_report.md`, `docs/results/test_report.md` และข้อจำกัดในหัวข้อก่อนหน้า
+
+## 22 ธ.ค. 2026: งานเพิ่มของธีม C (`scripts/theme_c_extras.py`)
+
+Nat ขอให้ทำ 4 ข้อจากข้อมูลที่มีอยู่ 
+ทั้ง 4 ข้อทำ **หลังจากรันช่วง test ไปแล้ว** แต่ไม่ได้เปลี่ยน signal, พอร์ต หรือ factor model ใด ๆ
+รัน: `python scripts/theme_c_extras.py` ผลอยู่ที่ `docs/results/theme_c_extras.md`
+
+1. **นิยามและเหตุผลของ signal** → `docs/SIGNAL.md` (คำถามวิจัย, นิยาม, ใครอยู่อีกฝั่ง, ทำไมเขายอมเสีย, เมื่อไหร่ใช้ไม่ได้)
+2. **Rank correlation กับ reversal** (Spearman ทุกไตรมาส แล้วเฉลี่ย)
+   - train −0.02 (ช่วง −0.33 ถึง 0.35), test −0.01 (ช่วง −0.17 ถึง 0.13) แทบไม่ซ้อนทับกัน
+   - IC ของ Quality หลังหักส่วนที่อธิบายด้วย reversal: train 0.009 (t 0.30), test 0.014 (t 0.50)
+   - **สรุป:** Quality ให้ข้อมูลที่ต่างจาก reversal แต่ข้อมูลส่วนนั้นไม่ได้ทำนายผลตอบแทน จึงไม่ได้ "เพิ่มข้อมูลที่มีประโยชน์"
+   - (correlation 0.87/0.99 ที่รายงานก่อนหน้าคือ correlation ของ **ผลตอบแทนพอร์ต** ซึ่งสูงเพราะทั้งสองพอร์ตเคลื่อนตามตลาดและ size เหมือนกัน ไม่ใช่ correlation ของ signal)
+3. **t-stat ของ alpha เทียบเกณฑ์** (ลอง signal ไป 3 ตัว: quality, quality_roe8med, reversal ส่วน ESG/NVDR ตัดก่อน backtest)
+   - เกณฑ์ Bonferroni 5% สำหรับ 3 การทดสอบ: 2.39 (normal), 2.60 (t, df 21, train), 2.93 (t, df 9, test)
+   - train: ไม่มีตัวไหนผ่านแม้เกณฑ์ 1.96 (Quality top 20 t = 0.45)
+   - test: alpha ของพอร์ต top 20 ผ่าน 1.96 (Quality t = 2.45) แต่**ไม่ผ่าน 3.0 และไม่ผ่าน Bonferroni** ส่วน long-short Q5−Q1 ไม่ผ่านแม้ 1.96
+   - alpha ช่วง test มาจาก MKT beta ติดลบกับ HML (DY) ที่สูงผิดปกติ ตามที่อธิบายไว้ในหัวข้อผล test
+4. **Quintile เรียงตามอันดับหรือไม่**
+   - Quality train: 9.2%, 8.9%, 9.3%, 8.2%, 5.5% (Q1→Q5) ลดลงเมื่อคะแนนสูงขึ้น (rank corr −0.70) Q5 ชนะ Q1 แค่ 12 จาก 26 ไตรมาส
+   - Quality test: 0.5%, −3.6%, −8.1%, −3.9%, −1.6% เป็นรูปตัว U ไม่เรียง (rank corr −0.30) Q5 ชนะ Q1 7 จาก 14 ไตรมาส
+   - reversal ก็ไม่เรียงเช่นกัน (train rank corr 0.00, test 0.60 แต่ Q5 ต่ำกว่า Q4)
+   - **สรุป:** ไม่มี signal ไหนที่ quintile เรียงตามอันดับ ทั้งสองช่วง
+- เพิ่มฟังก์ชันใน `backtest.py`: `signal_rank_correlation`, `residual_ic`, `monotonicity`, `t_critical`, `bonferroni_threshold`
+  (ค่าวิกฤต t คำนวณเองด้วยการอินทิเกรตเชิงตัวเลข ไม่ใช้ scipy เทียบกับตาราง t ได้ 2.228 ที่ df 10) และ test เพิ่ม 2 ข้อ (`pytest -q` 14 ข้อผ่าน)

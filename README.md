@@ -39,7 +39,9 @@ python scripts/build_quarterly.py   # data/processed/{universe_q,returns_q,signa
 python scripts/analyze_train.py     # data/processed/train_report.md
 python scripts/build_quarterly.py test   # *_test.csv (formations 2022-12-31 .. 2026-03-31)
 python scripts/analyze_train.py test     # data/processed/test_report.md (run once, config frozen in docs/FROZEN_CONFIG.md)
+python scripts/theme_c_extras.py         # data/processed/theme_c_extras.md (signal overlap, multiple testing, quintile order)
 pytest -q
 ```
 
-Copies of the two reports are kept in `docs/results/` (`data/processed/` is not committed).
+Copies of the reports are kept in `docs/results/` (`data/processed/` is not committed).
+
