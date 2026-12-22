@@ -346,3 +346,19 @@ Nat ไม่ได้ตอบการ์ดเรื่องวิธีค�
 - limit: ขาดทุนเกิน VaR 1 ไตรมาส (ม.ค.–มี.ค. 2025 พอร์ต −29.6% เมื่อ DELTA ร่วง 57%), แพ้ TRI เกิน active VaR 1 ไตรมาส, drawdown ลึกกว่า train 2 สิ้นไตรมาส, **kill rule ไม่ทำงาน** ผลแบบเดินต่อจนจบกับแบบหยุดตามกฎจึงเท่ากัน
 - **ช่วงวิกฤต:** COVID ไตรมาส 1/2020 แบบที่เลือก −22.4% เทียบ TRI −29.0% (ดีกว่า 6.6%), ภาษีสหรัฐ ไตรมาส 2/2025 +4.6% เทียบ TRI −4.1% (ดีกว่า 8.7%)
 - ภาคผนวกในรายงานมีผล test ของทั้ง 6 แบบ: แบบถ่วงเท่ากันทุกแบบแพ้ TRI ส่วนแบบถ่วงตาม mcap ชนะ ซึ่งสะท้อนผลของ size และ DELTA มากกว่า signal
+
+## 22 ธ.ค. 2026: ข้อ 5 เทียบ method ที่เขียนเองกับ library (`scripts/method_check.py`)
+
+รัน: `python scripts/method_check.py` (อยู่ใน `run_all.sh` แล้ว) ผลอยู่ที่ `docs/results/method_check.md`
+library ใช้เฉพาะสำหรับเทียบ ตัว pipeline ไม่ได้เรียก library เหล่านี้ (เพิ่ม scipy 1.18.1 และ statsmodels 0.15.0 ใน `requirements.txt`)
+
+| method ที่เขียนเอง | สูตร | library ที่ใช้เทียบ | ผลต่างสูงสุด |
+|---|---|---|---|
+| `ols_newey_west` | β = (X'X)⁻¹X'y, cov = (X'X)⁻¹ S (X'X)⁻¹ × n/(n−k), S มี Bartlett weight lag 1 | statsmodels OLS `cov_type="HAC"`, maxlags=1, use_correction=True | coef และ SE < 1e-12 |
+| `information_coefficient` | correlation ของ rank (rank เฉลี่ยเมื่อค่าเท่ากัน) | `scipy.stats.spearmanr` | < 1e-12 |
+| `t_critical` | อินทิเกรต density ของ t เชิงตัวเลข แล้วหาค่าด้วย bisection | `scipy.stats.t.ppf` | < 1e-8 |
+
+- เทียบบนข้อมูลจริงที่ใช้ในรายงาน: regression ทั้ง 6 ชุด (3 signal × 2 ช่วง) และ IC ทุกวันสร้างพอร์ต (26 + 14 วัน × 3 signal)
+- t-stat ของ alpha ตรงกันถึงทศนิยม 4 ตำแหน่ง เช่น Quality ช่วง test 2.4497 ทั้งสองแบบ
+- method อื่นที่เขียนเองโดยไม่มีตัวเทียบใน library มาตรฐาน: Deflated Sharpe (ตรวจด้วย unit test ว่าค่าสูงขึ้น/ต่ำลงตามจำนวนการลองและความแปรปรวน), VaR/ES, ต้นทุนจุดคุ้มทุน
+- เพิ่ม unit test เทียบ Newey-West กับ statsmodels บนข้อมูลสุ่ม (`pytest -q` ผ่าน 20 ข้อ)

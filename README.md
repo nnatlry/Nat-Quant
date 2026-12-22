@@ -6,7 +6,7 @@ Rebalanced quarterly on a point-in-time top-100-by-market-cap universe that incl
 
 - Signal definition and rationale: [`docs/SIGNAL.md`](docs/SIGNAL.md)
 - Locked configuration: [`docs/FROZEN_CONFIG.md`](docs/FROZEN_CONFIG.md)
-- Results: [`docs/results/`](docs/results/) (train, test, theme C extras, costs/configurations/risk)
+- Results: [`docs/results/`](docs/results/) (train, test, theme C extras, costs/configurations/risk, method check)
 - Working log, every step and decision (Thai): [`docs/WORKLOG.md`](docs/WORKLOG.md)
 
 ## Reproduce every number
@@ -20,7 +20,7 @@ pip install -r requirements.txt
 ./run_all.sh
 ```
 
-`run_all.sh` runs the steps below in order, runs the unit tests, then compares the four reports it
+`run_all.sh` runs the steps below in order, runs the unit tests, then compares the five reports it
 just wrote in `data/processed/` with the committed copies in `docs/results/`. It prints `match` for
 each and exits non-zero if any number differs. A full run takes about 10 seconds.
 
@@ -33,7 +33,8 @@ each and exits non-zero if any number differs. A full run takes about 10 seconds
 | 5 | `python scripts/analyze_train.py test` | `test_report.md`, `test_series_q.csv` |
 | 6 | `python scripts/theme_c_extras.py` | `theme_c_extras.md` |
 | 7 | `python scripts/robustness.py` | `robustness_report.md`, `robustness_series_q.csv` |
-| 8 | `pytest -q` | 19 unit tests |
+| 8 | `python scripts/method_check.py` | `method_check.md` (self-written methods vs statsmodels/scipy) |
+| 9 | `pytest -q` | 20 unit tests |
 
 `data/processed/` is not committed; it is rebuilt by the steps above.
 
