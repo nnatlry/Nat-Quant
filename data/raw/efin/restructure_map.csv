@@ -1,0 +1,15 @@
+old_symbol,new_symbol,switch_date,note
+TRUEE,TRUE,2023-03-01,TRUE-DTAC amalgamation; new TRUE security from 2023-03-01
+CPAXTT,CPAXT,2024-10-01,Makro/CP Axtra restructure; old security (formerly MAKRO) delisted 2024-10-01
+BANPUU,BANPU,2026-07-31,Banpu restructure; old security delisted 2026-07-31 and new BANPU listed same day
+BKI,BKIH,2024-06-18,Bangkok Insurance holding-company restructure; BKI delisted and BKIH listed 2024-06-18
+STEC,STECON,2024-10-29,Sino-Thai holding-company restructure; STEC delisted and STECON listed 2024-10-29
+TIP,TIPH,2021-09-07,holding restructure (share swap); TIP delisted 2021-09-07
+SCBB,SCB,2022-04-27,holding restructure (share swap to SCBX); old bank security delisted 2022-04-27
+GULFI,GULF,2025-04-01,amalgamation of GULF (old) and INTUCH into GULF (new); old securities delisted 2025-04-01
+INTUCH,GULF,2025-04-01,amalgamation of GULF (old) and INTUCH into GULF (new)
+DTAC,TRUE,2023-03-01,amalgamation of TRUE (old) and DTAC into TRUE (new)
+SMK,TGH,2019-07-31,holding restructure (Syn Mun Kong Insurance -> Thai Group Holdings)
+PS,PSH,2016-12-01,holding restructure (Pruksa Real Estate -> Pruksa Holding; share swap)
+ROBINS,CRC,2020-02-20,share swap into Central Retail Corp at IPO (verify ratio)
+COL,CRC,2021-02-22,share swap into Central Retail Corp (verify ratio)

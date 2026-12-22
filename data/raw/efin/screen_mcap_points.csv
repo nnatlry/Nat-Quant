@@ -1,0 +1,170 @@
+symbol,date,mcap_m,tool
+TKN,2017-12-29,28842,efin_valuation_daily_get
+ROJNA,2018-06-29,10304,efin_valuation_daily_get
+STGT,2021-06-30,119303,efin_valuation_daily_get
+DCC,2018-06-29,14492,efin_valuation_daily_get
+SPCG,2018-06-29,18798,efin_valuation_daily_get
+TQM,2020-12-30,40350,efin_valuation_daily_get
+SINGER,2021-06-30,18183,efin_valuation_daily_get
+PSH,2017-06-30,48766,efin_valuation_daily_get
+AAV,2018-06-29,24250,efin_valuation_daily_get
+MOSHI,2022-12-30,10950,efin_valuation_daily_get
+SKY,2021-06-30,7272,efin_valuation_daily_get
+RBF,2020-12-30,18600,efin_valuation_daily_get
+SAPPE,2018-06-29,7427,efin_valuation_daily_get
+KGI,2018-06-29,7609,efin_valuation_daily_get
+FORTH,2021-12-30,20352,efin_valuation_daily_get
+GST,2018-06-29,7673,efin_valuation_daily_get
+PSP,2021-06-30,,efin_valuation_daily_get (listed 2023-08-30; no train data)
+AAI,2022-12-30,14663,efin_valuation_daily_get
+SSP,2018-06-29,7514,efin_valuation_daily_get
+MC,2018-06-29,8960,efin_valuation_daily_get
+DUSIT,2018-06-29,10200,efin_valuation_daily_get
+NER,2021-06-30,11353,efin_valuation_daily_get
+KAMART,2018-06-29,3573,efin_valuation_daily_get
+PRG,2018-06-29,7920,efin_valuation_daily_get
+SUC,2018-06-29,12900,efin_valuation_daily_get
+SC,2018-06-29,13793,efin_valuation_daily_get
+SIS,2021-06-30,13395,efin_valuation_daily_get
+KLINIQ,2022-12-30,8525,efin_valuation_daily_get
+LANNA,2022-06-30,10132,efin_valuation_daily_get
+STPI,2017-06-30,13245,efin_valuation_daily_get
+ILM,2018-06-29,,efin_valuation_daily_get (listed 2019-07-26)
+SAV,2022-12-30,,efin_valuation_daily_get (listed 2023-09-26; no train data)
+BBGI,2021-06-30,,efin_valuation_daily_get (listed 2022-03-17)
+SYNEX,2021-06-30,22243,efin_valuation_daily_get
+TGH,2018-06-29,,efin_valuation_daily_get (listed 2019-07-31)
+SA,2022-12-30,9841,efin_valuation_daily_get
+SAT,2018-06-29,9142,efin_valuation_daily_get
+KTIS,2017-06-30,26634,efin_valuation_daily_get
+MGC,2022-12-30,,efin_valuation_daily_get (listed 2023-04-26; no train data)
+AIT,2021-06-30,4457,efin_valuation_daily_get
+NSL,2022-06-30,4980,efin_valuation_daily_get
+ILM,2021-06-30,7525,efin_valuation_daily_get
+TGH,2021-06-30,24443,efin_valuation_daily_get
+BBGI,2022-06-30,11640,efin_valuation_daily_get
+DITTO,2022-12-30,31419,efin_valuation_daily_get
+SCAP,2022-12-30,34808,efin_valuation_daily_get
+SGC,2022-12-30,16219,efin_valuation_daily_get
+CREDIT,,,listed 2024-02-09
+CCET,2018-06-29,8153,efin_valuation_daily_get
+LPN,2016-06-30,19037,efin_valuation_daily_get
+MAJOR,2017-06-30,30195,efin_valuation_daily_get
+WORK,2017-06-30,26283,efin_valuation_daily_get
+SUPER,2018-06-29,17230,efin_valuation_daily_get
+ORI,2018-06-29,26719,efin_valuation_daily_get
+UNIQ,2017-06-30,19891,efin_valuation_daily_get
+RS,2019-06-28,17573,efin_valuation_daily_get
+ONEE,2022-06-30,25003,efin_valuation_daily_get
+BEAUTY,2017-06-30,32410,efin_valuation_daily_get
+GL,2016-06-30,54914,efin_valuation_daily_get
+BJCHI,2016-06-30,10080,efin_valuation_daily_get
+SAMART,2016-06-30,17010,efin_valuation_daily_get
+MONO,2016-06-30,10051,efin_valuation_daily_get
+ANAN,2016-06-30,13265,efin_valuation_daily_get
+PF,2016-06-30,6978,efin_valuation_daily_get
+NOK,2016-06-30,5344,efin_valuation_daily_get
+TK,2016-06-30,5750,efin_valuation_daily_get
+ASK,2021-06-30,18475,efin_valuation_daily_get
+CHAYO,2021-06-30,12049,efin_valuation_daily_get
+THREL,2016-06-30,6060,efin_valuation_daily_get
+KSL,2016-06-30,17906,efin_valuation_daily_get
+MALEE,2016-06-30,7000,efin_valuation_daily_get
+SNP,2017-06-30,11672,efin_valuation_daily_get
+GRAMMY,2016-06-30,6560,efin_valuation_daily_get
+SENA,2017-06-30,4685,efin_valuation_daily_get
+SCN,2017-06-30,6300,efin_valuation_daily_get
+TTCL,2016-06-30,12264,efin_valuation_daily_get
+IFEC,2016-06-30,12499,efin_valuation_daily_get
+BAFS,2017-06-30,29644,efin_valuation_daily_get
+PLAT,2017-06-30,19740,efin_valuation_daily_get
+RT,2022-06-30,1760,efin_valuation_daily_get
+NEX,2021-12-30,32652,efin_valuation_daily_get
+BBIK,2022-12-30,13350,efin_valuation_daily_get
+JKN,2021-06-30,6136,efin_valuation_daily_get
+SAK,2021-06-30,21170,efin_valuation_daily_get
+MASTER,,,listed 2023-01-25
+KUN,2022-12-30,1647,efin_valuation_daily_get
+SMPC,2022-06-30,8086,efin_valuation_daily_get
+SPA,2018-06-29,8151,efin_valuation_daily_get
+BRR,2021-06-30,5563,efin_valuation_daily_get
+BPP,2017-06-30,80711,efin_valuation_daily_get
+OISHI,2017-06-30,25688,efin_valuation_daily_get
+GOLD,2017-06-30,17196,efin_valuation_daily_get
+SF,2017-06-30,10660,efin_valuation_daily_get
+GLAND,2017-06-30,13472,efin_valuation_daily_get
+COTTO,,,listed 2018-08-01 (recheck later date)
+TCCC,2017-06-30,40930,efin_valuation_daily_get
+TVI,2017-06-30,1200,efin_valuation_daily_get
+THRE,2016-06-30,10200,efin_valuation_daily_get
+PS,2016-06-30,56375,efin_valuation_daily_get
+TF,2016-06-30,31230,efin_valuation_daily_get
+PR,2016-06-30,8009,efin_valuation_daily_get
+SVI,2021-06-30,10593,efin_valuation_daily_get
+UOBKH,2017-06-30,1950,efin_valuation_daily_get
+LRH,2017-06-30,4417,efin_valuation_daily_get
+BSRC,2017-06-30,34955,efin_valuation_daily_get
+TIC,2017-06-30,587,efin_valuation_daily_get
+SSC,2017-06-30,14625,efin_valuation_daily_get
+VNT,2017-06-30,22637,efin_valuation_daily_get
+SFP,2017-06-30,4200,efin_valuation_daily_get
+ROBINS,2017-06-30,64696,efin_valuation_daily_get
+SVH,2017-06-30,34900,efin_valuation_daily_get
+COL,2017-06-30,16000,efin_valuation_daily_get
+CSL,2017-06-30,3567,efin_valuation_daily_get
+NSI,2017-06-30,1081,efin_valuation_daily_get
+EARTH,2016-06-30,16498,efin_valuation_daily_get
+TR,2017-06-30,8770,efin_valuation_daily_get
+BAT-3K,2017-06-30,4100,efin_valuation_daily_get
+DSGT,2016-06-30,4334,efin_valuation_daily_get
+THL,2017-06-30,0,suspended (mcap 0)
+PACE,2017-06-30,10522,efin_valuation_daily_get
+IEC,2016-06-30,6102,efin_valuation_daily_get
+AKS,2017-06-30,0,suspended (mcap 0)
+PRO,2017-06-30,0,suspended (mcap 0)
+STHAI,2017-06-30,0,suspended (mcap 0)
+TPC,2016-06-30,26469,efin_valuation_daily_get
+SMK,2017-06-30,8700,efin_valuation_daily_get
+BRC,2016-06-30,0,suspended (mcap 0)
+SSI,2016-06-30,1608,efin_valuation_daily_get
+WORLD,2017-06-30,0,suspended (mcap 0)
+COTTO,2018-12-28,11866,efin_valuation_daily_get
+CNS,2017-06-30,5290,efin_valuation_daily_get
+TTL,2017-06-30,0,suspended (mcap 0)
+TTTM,2017-06-30,624,efin_valuation_daily_get
+KBS,2022-06-30,2580,efin_valuation_daily_get
+WR,2017-06-30,0,suspended (mcap 0)
+YNP,2017-06-30,0,suspended (mcap 0)
+3K-BAT,2021-06-30,5370,efin_valuation_daily_get
+TRITN,2017-06-30,2008,efin_valuation_daily_get
+MAX,2017-06-30,1194,efin_valuation_daily_get
+SCAN,2016-06-30,0,suspended (mcap 0)
+SABUY,2022-12-30,,efin_valuation_daily_get (no data under this symbol)
+SAPPE,2024-06-28,31291,efin_valuation_daily_get
+SAPPE,2025-06-30,8786,efin_valuation_daily_get
+SNNP,2025-06-30,8448,efin_valuation_daily_get
+SISB,2024-06-28,34310,efin_valuation_daily_get
+SAV,2024-06-28,14016,efin_valuation_daily_get
+SAV,2025-06-30,6656,efin_valuation_daily_get
+SAV,2025-12-30,7488,efin_valuation_daily_get
+SKY,2024-06-28,17744,efin_valuation_daily_get
+ROJNA,2024-06-28,12325,efin_valuation_daily_get
+MOSHI,2024-06-28,15262,efin_valuation_daily_get
+MOSHI,2025-06-30,13282,efin_valuation_daily_get
+MOSHI,2025-12-30,11385,efin_valuation_daily_get
+KGI,2024-06-28,8525,efin_valuation_daily_get
+PSP,2024-06-28,7070,efin_valuation_daily_get
+KLINIQ,2024-06-28,9735,efin_valuation_daily_get
+SVI,2024-06-28,18410,efin_valuation_daily_get
+SVI,2024-12-30,15826,efin_valuation_daily_get
+SVI,2025-06-30,12596,efin_valuation_daily_get
+SVI,2025-12-30,15718,efin_valuation_daily_get
+GST,2025-06-30,8111,efin_valuation_daily_get
+SSP,2025-06-30,5418,efin_valuation_daily_get
+MC,2025-06-30,7603,efin_valuation_daily_get
+DUSIT,2025-06-30,6843,efin_valuation_daily_get
+NER,2025-06-30,7539,efin_valuation_daily_get
+KAMART,2025-06-30,9625,efin_valuation_daily_get
+PRG,2025-06-30,5417,efin_valuation_daily_get
+LANNA,2025-06-30,8085,efin_valuation_daily_get
+ILM,2025-06-30,6161,efin_valuation_daily_get

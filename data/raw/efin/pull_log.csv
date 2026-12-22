@@ -1,0 +1,238 @@
+dataset,tool,params,page,result_count,total_count,pulled_at
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (MF rows AN-*/ASCO/ASPS Unlisted omitted),1,100,1158,2026-12-21T07:35:46Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (MF sector rows omitted),2,100,1158,2026-12-21T07:36:23Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (only Listed or delisted>=2016 kept; MF rows omitted),3,100,1158,2026-12-21T07:37:01Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (only Listed or delisted>=2016 kept; MF rows omitted),4,100,1158,2026-12-21T07:37:22Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (only non-fund Listed or delisted>=2016 kept from here on),5,100,1158,2026-12-21T07:37:47Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept),6,100,1158,2026-12-21T07:38:05Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept),7,100,1158,2026-12-21T07:38:28Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept),8,100,1158,2026-12-21T07:39:56Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept),9,100,1158,2026-12-21T07:40:14Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept; infra funds flagged is_fund=1),10,100,1158,2026-12-21T07:40:31Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept),11,100,1158,2026-12-21T07:40:47Z
+stock_list,efin_set_stock_search,market=SET status=ALL limit=100 (non-fund Listed or delisted>=2016 kept),12,58,1158,2026-12-21T07:40:59Z
+mcap_latest,efin_valuation_scan,market=SET market_cap>1e9 sort=market_cap DESC limit=50,1,50,500,2026-12-21T07:41:43Z
+mcap_latest,efin_valuation_scan,market=SET market_cap>1e9 sort=market_cap DESC limit=50,2,50,500,2026-12-21T07:42:04Z
+mcap_latest,efin_valuation_scan,market=SET market_cap>1e9 sort=market_cap DESC limit=50,3,50,500,2026-12-21T07:42:21Z
+mcap_latest,efin_valuation_scan,market=SET market_cap>1e9 sort=market_cap DESC limit=50 (stopped at rank 200 ~7bn),4,50,500,2026-12-21T07:43:15Z
+valuation_quarter,efin_valuation_quarter_get,symbol=PTT fiscal_year=2026 limit_year=12,1,47,47,2026-12-21T07:44:12Z
+valuation_quarter,efin_valuation_quarter_get,symbol=DELTA fiscal_year=2026 limit_year=12,1,47,47,2026-12-21T07:45:05Z
+valuation_quarter,efin_valuation_quarter_get,symbol=ADVANC fiscal_year=2026 limit_year=12,1,47,47,2026-12-21T07:45:05Z
+valuation_quarter,efin_valuation_quarter_get,symbol=GULF fiscal_year=2026 limit_year=12 (new security listed 2025-04-01; pre-merger history under GULFI),1,8,8,2026-12-21T07:45:05Z
+valuation_quarter,efin_valuation_quarter_get,symbol=AOT fiscal_year=2026 limit_year=12,1,47,47,2026-12-21T07:45:39Z
+valuation_quarter,efin_valuation_quarter_get,symbol=KTB fiscal_year=2026 limit_year=12,1,47,47,2026-12-21T07:45:39Z
+valuation_quarter,efin_valuation_quarter_get,symbol=KBANK fiscal_year=2026 limit_year=12,1,47,47,2026-12-21T07:45:39Z
+valuation_quarter/PTTEP,efin_valuation_quarter_get,symbol=PTTEP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:46+00:00
+valuation_quarter/SCB,efin_valuation_quarter_get,symbol=SCB fiscal_year=2026 limit_year=12,1,19,,2026-12-21T07:46+00:00
+valuation_quarter/CPALL,efin_valuation_quarter_get,symbol=CPALL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:46+00:00
+valuation_quarter/BBL,efin_valuation_quarter_get,symbol=BBL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:48+00:00
+valuation_quarter/BDMS,efin_valuation_quarter_get,symbol=BDMS fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:48+00:00
+valuation_quarter/CPN,efin_valuation_quarter_get,symbol=CPN fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:49+00:00
+valuation_quarter/SCC,efin_valuation_quarter_get,symbol=SCC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:49+00:00
+valuation_quarter/BAY,efin_valuation_quarter_get,symbol=BAY fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:50+00:00
+valuation_quarter/TTB,efin_valuation_quarter_get,symbol=TTB fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:50+00:00
+valuation_quarter/PTTGC,efin_valuation_quarter_get,symbol=PTTGC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:51+00:00
+valuation_quarter/CPF,efin_valuation_quarter_get,symbol=CPF fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:51+00:00
+valuation_quarter/BH,efin_valuation_quarter_get,symbol=BH fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:52+00:00
+valuation_quarter/MINT,efin_valuation_quarter_get,symbol=MINT fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:52+00:00
+valuation_quarter/IVL,efin_valuation_quarter_get,symbol=IVL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:53+00:00
+valuation_quarter/TOP,efin_valuation_quarter_get,symbol=TOP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:53+00:00
+valuation_quarter/BEM,efin_valuation_quarter_get,symbol=BEM fiscal_year=2026 limit_year=12,1,45,,2026-12-21T07:54+00:00
+valuation_quarter/TISCO,efin_valuation_quarter_get,symbol=TISCO fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:54+00:00
+valuation_quarter/KKP,efin_valuation_quarter_get,symbol=KKP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:55+00:00
+valuation_quarter/KTC,efin_valuation_quarter_get,symbol=KTC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:55+00:00
+valuation_quarter/BJC,efin_valuation_quarter_get,symbol=BJC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:52+00:00
+valuation_quarter/HMPRO,efin_valuation_quarter_get,symbol=HMPRO fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:52+00:00
+valuation_quarter/TLI,efin_valuation_quarter_get,symbol=TLI fiscal_year=2026 limit_year=12,1,20,,2026-12-21T07:53+00:00
+valuation_quarter/SCGP,efin_valuation_quarter_get,symbol=SCGP fiscal_year=2026 limit_year=12,1,27,,2026-12-21T07:53+00:00
+valuation_quarter/AWC,efin_valuation_quarter_get,symbol=AWC fiscal_year=2026 limit_year=12,1,31,,2026-12-21T07:54+00:00
+valuation_quarter/TCAP,efin_valuation_quarter_get,symbol=TCAP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:54+00:00
+valuation_quarter/RATCH,efin_valuation_quarter_get,symbol=RATCH fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:54+00:00
+valuation_quarter/COM7,efin_valuation_quarter_get,symbol=COM7 fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:54+00:00
+valuation_quarter/EGCO,efin_valuation_quarter_get,symbol=EGCO fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:55+00:00
+valuation_quarter/KCE,efin_valuation_quarter_get,symbol=KCE fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:55+00:00
+valuation_quarter/WHA,efin_valuation_quarter_get,symbol=WHA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:55+00:00
+valuation_quarter/CBG,efin_valuation_quarter_get,symbol=CBG fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:55+00:00
+valuation_quarter/OSP,efin_valuation_quarter_get,symbol=OSP fiscal_year=2026 limit_year=12,1,35,,2026-12-21T07:56+00:00
+valuation_quarter/MTC,efin_valuation_quarter_get,symbol=MTC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:56+00:00
+valuation_quarter/TU,efin_valuation_quarter_get,symbol=TU fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:56+00:00
+valuation_quarter/BCP,efin_valuation_quarter_get,symbol=BCP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:56+00:00
+valuation_quarter/CENTEL,efin_valuation_quarter_get,symbol=CENTEL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:57+00:00
+valuation_quarter/TFG,efin_valuation_quarter_get,symbol=TFG fiscal_year=2026 limit_year=12,1,46,,2026-12-21T07:57+00:00
+valuation_quarter/SPRC,efin_valuation_quarter_get,symbol=SPRC fiscal_year=2026 limit_year=12,1,45,,2026-12-21T07:57+00:00
+valuation_quarter/ITC,efin_valuation_quarter_get,symbol=ITC fiscal_year=2026 limit_year=12,1,17,,2026-12-21T07:57+00:00
+valuation_quarter/BGRIM,efin_valuation_quarter_get,symbol=BGRIM fiscal_year=2026 limit_year=12,1,40,,2026-12-21T07:58+00:00
+valuation_quarter/TIDLOR,efin_valuation_quarter_get,symbol=TIDLOR fiscal_year=2026 limit_year=12,1,9,,2026-12-21T07:58+00:00
+valuation_quarter/SCCC,efin_valuation_quarter_get,symbol=SCCC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:58+00:00
+valuation_quarter/LH,efin_valuation_quarter_get,symbol=LH fiscal_year=2026 limit_year=12,1,47,,2026-12-21T07:58+00:00
+valuation_quarter/BTG,efin_valuation_quarter_get,symbol=BTG fiscal_year=2026 limit_year=12,1,18,,2026-12-21T08:00+00:00
+valuation_quarter/IRPC,efin_valuation_quarter_get,symbol=IRPC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:00+00:00
+valuation_quarter/TTW,efin_valuation_quarter_get,symbol=TTW fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:00+00:00
+valuation_quarter/MBK,efin_valuation_quarter_get,symbol=MBK fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:00+00:00
+valuation_quarter/HANA,efin_valuation_quarter_get,symbol=HANA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:01+00:00
+valuation_quarter/GUNKUL,efin_valuation_quarter_get,symbol=GUNKUL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:01+00:00
+valuation_quarter/BA,efin_valuation_quarter_get,symbol=BA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:01+00:00
+valuation_quarter/GLOBAL,efin_valuation_quarter_get,symbol=GLOBAL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:01+00:00
+valuation_quarter/BLA,efin_valuation_quarter_get,symbol=BLA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:02+00:00
+valuation_quarter/SAWAD,efin_valuation_quarter_get,symbol=SAWAD fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:02+00:00
+valuation_quarter/PLANB,efin_valuation_quarter_get,symbol=PLANB fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:02+00:00
+valuation_quarter/RCL,efin_valuation_quarter_get,symbol=RCL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:02+00:00
+valuation_quarter/GPSC,efin_valuation_quarter_get,symbol=GPSC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:03+00:00
+valuation_quarter/SPI,efin_valuation_quarter_get,symbol=SPI fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:03+00:00
+valuation_quarter/TRUE,efin_valuation_quarter_get,symbol=TRUE fiscal_year=2026 limit_year=4,1,15,,2026-12-21T08:04+00:00
+valuation_quarter/TRUEE,efin_valuation_quarter_get,symbol=TRUEE fiscal_year=2023 limit_year=9,1,32,,2026-12-21T08:04+00:00
+valuation_quarter/CPAXT,efin_valuation_quarter_get,symbol=CPAXT fiscal_year=2026 limit_year=4,1,11,,2026-12-21T08:05+00:00
+valuation_quarter/CPAXTT,efin_valuation_quarter_get,symbol=CPAXTT fiscal_year=2024 limit_year=10,1,38,,2026-12-21T08:05+00:00
+valuation_quarter/CRC,efin_valuation_quarter_get,symbol=CRC fiscal_year=2026 limit_year=7,1,27,,2026-12-21T08:05+00:00
+valuation_quarter/OR,efin_valuation_quarter_get,symbol=OR fiscal_year=2026 limit_year=6,1,23,,2026-12-21T08:05+00:00
+valuation_quarter/THAI,efin_valuation_quarter_get,symbol=THAI fiscal_year=2026 limit_year=12,1,46,,2026-12-21T08:05+00:00
+valuation_quarter/BANPU,efin_valuation_quarter_get,symbol=BANPU fiscal_year=2026 limit_year=12,1,4,,2026-12-21T08:05+00:00
+valuation_quarter/BANPUU,efin_valuation_quarter_get,symbol=BANPUU fiscal_year=2026 limit_year=12,1,45,,2026-12-21T08:06+00:00
+valuation_quarter/TOA,efin_valuation_quarter_get,symbol=TOA fiscal_year=2026 limit_year=12,1,40,,2026-12-21T08:06+00:00
+valuation_quarter/BKI,efin_valuation_quarter_get,symbol=BKI fiscal_year=2026 limit_year=12,1,37,,2026-12-21T08:07+00:00
+valuation_quarter/MEGA,efin_valuation_quarter_get,symbol=MEGA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:07+00:00
+valuation_quarter/BKIH,efin_valuation_quarter_get,symbol=BKIH fiscal_year=2026 limit_year=3,1,10,,2026-12-21T08:08+00:00
+valuation_quarter/SPALI,efin_valuation_quarter_get,symbol=SPALI fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:08+00:00
+valuation_quarter/CK,efin_valuation_quarter_get,symbol=CK fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:09+00:00
+valuation_quarter/AMATA,efin_valuation_quarter_get,symbol=AMATA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:09+00:00
+valuation_quarter/BCH,efin_valuation_quarter_get,symbol=BCH fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:10+00:00
+valuation_quarter/STA,efin_valuation_quarter_get,symbol=STA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:10+00:00
+valuation_quarter/BTS,efin_valuation_quarter_get,symbol=BTS fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:11+00:00
+valuation_quarter/AP,efin_valuation_quarter_get,symbol=AP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:11+00:00
+valuation_quarter/RAM,efin_valuation_quarter_get,symbol=RAM fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:12+00:00
+valuation_quarter/TVO,efin_valuation_quarter_get,symbol=TVO fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:12+00:00
+valuation_quarter/SIRI,efin_valuation_quarter_get,symbol=SIRI fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:13+00:00
+valuation_quarter/WHAUP,efin_valuation_quarter_get,symbol=WHAUP fiscal_year=2026 limit_year=12,1,40,,2026-12-21T08:13+00:00
+valuation_quarter/LHFG,efin_valuation_quarter_get,symbol=LHFG fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:14+00:00
+valuation_quarter/STECON,efin_valuation_quarter_get,symbol=STECON fiscal_year=2026 limit_year=12,1,9,,2026-12-21T08:14+00:00
+valuation_quarter/STEC,efin_valuation_quarter_get,symbol=STEC fiscal_year=2024 limit_year=10,1,38,,2026-12-21T08:15+00:00
+valuation_quarter/TASCO,efin_valuation_quarter_get,symbol=TASCO fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:15+00:00
+valuation_quarter/AEONTS,efin_valuation_quarter_get,symbol=AEONTS fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:11+00:00
+valuation_quarter/ICHI,efin_valuation_quarter_get,symbol=ICHI fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:11+00:00
+valuation_quarter/PB,efin_valuation_quarter_get,symbol=PB fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:13+00:00
+valuation_quarter/BAM,efin_valuation_quarter_get,symbol=BAM fiscal_year=2026 limit_year=12,1,30,,2026-12-21T08:13+00:00
+valuation_quarter/SJWD,efin_valuation_quarter_get,symbol=SJWD fiscal_year=2026 limit_year=12,1,46,,2026-12-21T08:14+00:00
+valuation_quarter/BCPG,efin_valuation_quarter_get,symbol=BCPG fiscal_year=2026 limit_year=12,1,42,,2026-12-21T08:14+00:00
+valuation_quarter/PRM,efin_valuation_quarter_get,symbol=PRM fiscal_year=2026 limit_year=12,1,39,,2026-12-21T08:15+00:00
+valuation_quarter/M,efin_valuation_quarter_get,symbol=M fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:15+00:00
+valuation_quarter/SPC,efin_valuation_quarter_get,symbol=SPC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:16+00:00
+valuation_quarter/CHG,efin_valuation_quarter_get,symbol=CHG fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:16+00:00
+valuation_quarter/CKP,efin_valuation_quarter_get,symbol=CKP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:17+00:00
+valuation_quarter/STANLY,efin_valuation_quarter_get,symbol=STANLY fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:17+00:00
+valuation_quarter/VIBHA,efin_valuation_quarter_get,symbol=VIBHA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:18+00:00
+valuation_quarter/VGI,efin_valuation_quarter_get,symbol=VGI fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:18+00:00
+valuation_quarter/AURA,efin_valuation_quarter_get,symbol=AURA fiscal_year=2026 limit_year=12,1,17,,2026-12-21T08:19+00:00
+valuation_quarter/EA,efin_valuation_quarter_get,symbol=EA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:19+00:00
+valuation_quarter/SKR,efin_valuation_quarter_get,symbol=SKR fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:20+00:00
+valuation_quarter/AYUD,efin_valuation_quarter_get,symbol=AYUD fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:20+00:00
+valuation_quarter/ERW,efin_valuation_quarter_get,symbol=ERW fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:21+00:00
+valuation_quarter/BCT,efin_valuation_quarter_get,symbol=BCT fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:21+00:00
+valuation_quarter/PR9,efin_valuation_quarter_get,symbol=PR9 fiscal_year=2026 limit_year=12,1,35,,2026-12-21T08:23+00:00
+valuation_quarter/EPG,efin_valuation_quarter_get,symbol=EPG fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:23+00:00
+valuation_quarter/SAUCE,efin_valuation_quarter_get,symbol=SAUCE fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:25+00:00
+valuation_quarter/TIPH,efin_valuation_quarter_get,symbol=TIPH fiscal_year=2026 limit_year=12,1,21,,2026-12-21T08:25+00:00
+valuation_quarter/TIP,efin_valuation_quarter_get,symbol=TIP fiscal_year=2021 limit_year=7,1,26,,2026-12-21T08:27+00:00
+valuation_quarter/TPIPL,efin_valuation_quarter_get,symbol=TPIPL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:27+00:00
+valuation_quarter/FPT,efin_valuation_quarter_get,symbol=FPT fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:29+00:00
+valuation_quarter/SGP,efin_valuation_quarter_get,symbol=SGP fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:29+00:00
+valuation_quarter/THG,efin_valuation_quarter_get,symbol=THG fiscal_year=2026 limit_year=12,1,38,,2026-12-21T08:31+00:00
+valuation_quarter/QH,efin_valuation_quarter_get,symbol=QH fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:31+00:00
+valuation_quarter/DMT,efin_valuation_quarter_get,symbol=DMT fiscal_year=2026 limit_year=12,1,24,,2026-12-21T08:33+00:00
+valuation_quarter/PSL,efin_valuation_quarter_get,symbol=PSL fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:33+00:00
+valuation_quarter/JMART,efin_valuation_quarter_get,symbol=JMART fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:35+00:00
+valuation_quarter/JMT,efin_valuation_quarter_get,symbol=JMT fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:35+00:00
+valuation_quarter/ACE,efin_valuation_quarter_get,symbol=ACE fiscal_year=2026 limit_year=12,1,30,,2026-12-21T08:37+00:00
+valuation_quarter/PTL,efin_valuation_quarter_get,symbol=PTL fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:37+00:00
+valuation_quarter/THANI,efin_valuation_quarter_get,symbol=THANI fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:39+00:00
+valuation_quarter/MTI,efin_valuation_quarter_get,symbol=MTI fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:39+00:00
+valuation_quarter/PTG,efin_valuation_quarter_get,symbol=PTG fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:41+00:00
+valuation_quarter/GFPT,efin_valuation_quarter_get,symbol=GFPT fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:41+00:00
+valuation_quarter/SCGD,efin_valuation_quarter_get,symbol=SCGD fiscal_year=2026 limit_year=12,1,13,,2026-12-21T08:43+00:00
+valuation_quarter/DOHOME,efin_valuation_quarter_get,symbol=DOHOME fiscal_year=2026 limit_year=12,1,32,,2026-12-21T08:43+00:00
+valuation_quarter/ICC,efin_valuation_quarter_get,symbol=ICC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:25+00:00
+valuation_quarter/TPIPP,efin_valuation_quarter_get,symbol=TPIPP fiscal_year=2026 limit_year=12,1,40,,2026-12-21T08:25+00:00
+valuation_quarter/ALUCON,efin_valuation_quarter_get,symbol=ALUCON fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:26+00:00
+valuation_quarter/UVAN,efin_valuation_quarter_get,symbol=UVAN fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:26+00:00
+valuation_quarter/SCBB,efin_valuation_quarter_get,symbol=SCBB fiscal_year=2022 limit_year=8,1,28,,2026-12-21T08:27+00:00
+valuation_quarter/INTUCH,efin_valuation_quarter_get,symbol=INTUCH fiscal_year=2023 limit_year=9,1,36,,2026-12-21T08:27+00:00
+valuation_quarter/DTAC,efin_valuation_quarter_get,symbol=DTAC fiscal_year=2022 limit_year=8,1,32,,2026-12-21T08:28+00:00
+valuation_quarter/GULFI,efin_valuation_quarter_get,symbol=GULFI fiscal_year=2024 limit_year=10,1,31,,2026-12-21T08:28+00:00
+valuation_quarter/GLOW,efin_valuation_quarter_get,symbol=GLOW fiscal_year=2019 limit_year=5,1,19,,2026-12-21T08:29+00:00
+valuation_quarter/BEC,efin_valuation_quarter_get,symbol=BEC fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:29+00:00
+valuation_quarter/BIGC,efin_valuation_quarter_get,symbol=BIGC fiscal_year=2018 limit_year=4,1,10,,2026-12-21T08:30+00:00
+valuation_quarter/HEMRAJ,efin_valuation_quarter_get,symbol=HEMRAJ fiscal_year=2018 limit_year=4,1,4,,2026-12-21T08:30+00:00
+valuation_quarter/CIMBT,efin_valuation_quarter_get,symbol=CIMBT fiscal_year=2026 limit_year=12,1,46,,2026-12-21T08:31+00:00
+valuation_quarter/TTA,efin_valuation_quarter_get,symbol=TTA fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:31+00:00
+valuation_quarter/JAS,efin_valuation_quarter_get,symbol=JAS fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:32+00:00
+valuation_quarter/KEX,efin_valuation_quarter_get,symbol=KEX fiscal_year=2025 limit_year=7,1,21,,2026-12-21T08:32+00:00
+valuation_quarter/STARK,efin_valuation_quarter_get,symbol=STARK fiscal_year=2024 limit_year=10,1,32,,2026-12-21T08:33+00:00
+valuation_quarter/ITD,efin_valuation_quarter_get,symbol=ITD fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:33+00:00
+valuation_quarter/EASTW,efin_valuation_quarter_get,symbol=EASTW fiscal_year=2026 limit_year=12,1,47,,2026-12-21T08:34+00:00
+valuation_quarter/BLAND,efin_valuation_quarter_get,symbol=BLAND fiscal_year=2026 limit_year=12,1,48,,2026-12-21T08:34+00:00
+efin_screen,efin_valuation_daily_get,"from=D-7d to=D limit=1; 140 symbols",1,140,140,2026-12-21
+valuation_quarter/TKN,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,45,,2026-12-21
+valuation_quarter/STGT,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,28,,2026-12-21
+valuation_quarter/DCC,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
+valuation_quarter/SPCG,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
+valuation_quarter/TQM,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,34,,2026-12-21
+valuation_quarter/SINGER,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
+valuation_quarter/PSH,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,40,,2026-12-21
+valuation_quarter/AAV,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
+valuation_quarter/RBF,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,31,,2026-12-21
+valuation_quarter/FORTH,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
+valuation_quarter/AAI,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,18,,2026-12-21
+valuation_quarter/SUC,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
+valuation_quarter/SC,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
+valuation_quarter/SIS,efin_valuation_quarter_get,fiscal_year=2026 limit_year=12,1,47,,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=KTIS fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SYNEX fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=STPI fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=TGH fiscal_year=2026 limit_year=12",1,32,32,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=DITTO fiscal_year=2026 limit_year=12",1,24,24,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SCAP fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SGC fiscal_year=2026 limit_year=12",1,17,17,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=LPN fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=MAJOR fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=WORK fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SUPER fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=ORI fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=UNIQ fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=RS fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=ONEE fiscal_year=2026 limit_year=12",1,23,23,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=BEAUTY fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=GL fiscal_year=2025 limit_year=11",1,24,24,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SAMART fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=ANAN fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=ASK fiscal_year=2026 limit_year=12",1,47,47,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=CHAYO fiscal_year=2026 limit_year=12",1,36,36,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=KSL fiscal_year=2026 limit_year=12",1,48,48,2026-12-21
+valuation_quarter/TTCL,efin_valuation_quarter_get,"symbol=TTCL,fiscal_year=2026,limit_year=12",1,47,,2026-12-21T08:49:20Z
+valuation_quarter/IFEC,efin_valuation_quarter_get,"symbol=IFEC,fiscal_year=2024,limit_year=10",1,33,,2026-12-21T08:49:20Z
+valuation_quarter/BAFS,efin_valuation_quarter_get,"symbol=BAFS,fiscal_year=2026,limit_year=12",1,47,,2026-12-21T12:53:54Z
+valuation_quarter/BPP,efin_valuation_quarter_get,"symbol=BPP,fiscal_year=2026,limit_year=12",1,40,,2026-12-21T12:53:54Z
+valuation_quarter/PLAT,efin_valuation_quarter_get,"symbol=PLAT,fiscal_year=2026,limit_year=12",1,47,,2026-12-21T12:54:25Z
+valuation_quarter/OISHI,efin_valuation_quarter_get,"symbol=OISHI,fiscal_year=2023,limit_year=9",1,34,,2026-12-21T12:54:25Z
+valuation_quarter/NEX,efin_valuation_quarter_get,"symbol=NEX,fiscal_year=2026,limit_year=12",1,47,,2026-12-21T12:54:57Z
+valuation_quarter/GOLD,efin_valuation_quarter_get,"symbol=GOLD,fiscal_year=2020,limit_year=6",1,22,,2026-12-21T12:54:57Z
+valuation_quarter/BBIK,efin_valuation_quarter_get,"symbol=BBIK,fiscal_year=2026,limit_year=12",1,23,,2026-12-21T12:55:25Z
+valuation_quarter/GLAND,efin_valuation_quarter_get,"symbol=GLAND,fiscal_year=2026,limit_year=12",1,46,,2026-12-21T12:55:25Z
+valuation_quarter/SAK,efin_valuation_quarter_get,"symbol=SAK,fiscal_year=2026,limit_year=12",1,26,,2026-12-21T12:55:52Z
+valuation_quarter/TCCC,efin_valuation_quarter_get,"symbol=TCCC,fiscal_year=2023,limit_year=9",1,34,,2026-12-21T12:55:52Z
+valuation_quarter/PS,efin_valuation_quarter_get,"symbol=PS,fiscal_year=2016,limit_year=2",1,7,,2026-12-21T12:56:13Z
+valuation_quarter/TF,efin_valuation_quarter_get,"symbol=TF,fiscal_year=2017,limit_year=3",1,10,,2026-12-21T12:56:13Z
+valuation_quarter/TPC,efin_valuation_quarter_get,"symbol=TPC,fiscal_year=2017,limit_year=3",1,7,,2026-12-21T12:56:13Z
+valuation_quarter/EARTH,efin_valuation_quarter_get,"symbol=EARTH,fiscal_year=2019,limit_year=5",1,10,,2026-12-21T12:56:54Z
+valuation_quarter/ROBINS,efin_valuation_quarter_get,"symbol=ROBINS,fiscal_year=2020,limit_year=6",1,19,,2026-12-21T12:56:54Z
+valuation_quarter/COL,efin_valuation_quarter_get,"symbol=COL,fiscal_year=2021,limit_year=7",1,23,,2026-12-21T12:56:54Z
+valuation_quarter/VNT,efin_valuation_quarter_get,"symbol=VNT,fiscal_year=2022,limit_year=8",1,28,,2026-12-21T12:57:22Z
+valuation_quarter/SVH,efin_valuation_quarter_get,"symbol=SVH,fiscal_year=2022,limit_year=8",1,31,,2026-12-21T12:57:22Z
+valuation_quarter/BSRC,efin_valuation_quarter_get,"symbol=BSRC,fiscal_year=2025,limit_year=11",1,43,,2026-12-21T12:57:58Z
+valuation_quarter/SSC,efin_valuation_quarter_get,"symbol=SSC,fiscal_year=2024,limit_year=10",1,39,,2026-12-21T12:57:58Z
+valuation_quarter,efin_valuation_quarter_get,"symbol=TFMAMA fiscal_year=2026 limit_year=11 (listed 2017-10-16; missed by first screen)",1,39,39,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=CCET fiscal_year=2026 limit_year=11 (test-period screen)",1,43,43,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=MRDIYT fiscal_year=2026 limit_year=5 (listed 2025-11-05; test-period screen)",1,7,7,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=CREDIT fiscal_year=2026 limit_year=5 (listed 2024-02-09; test-period screen)",1,13,13,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SAPPE fiscal_year=2026 limit_year=5 (test-period screen; below 13.7b before 2022)",1,19,19,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SISB fiscal_year=2026 limit_year=5 (test-period screen)",1,19,19,2026-12-21
+valuation_quarter,efin_valuation_quarter_get,"symbol=SKY fiscal_year=2026 limit_year=4 (test-period screen; never above review cutoff)",1,15,15,2026-12-21
+efin_screen,efin_valuation_daily_get,"to=D (latest-only); 29 test-period spot checks",1,29,29,2026-12-21

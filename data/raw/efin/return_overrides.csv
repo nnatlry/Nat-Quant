@@ -1,0 +1,90 @@
+symbol,qend,close_start,close_end,price_return,source
+BJC,2016-06-30,39.12815,44.5,,efin_market_price_history_get end=2016-06-30/2016-09-30 period=5
+GL,2016-12-31,57.25,21.8,,efin_market_price_history_get end=2016-12-30/2017-03-31 period=5
+GL,2017-09-30,23.4,6.8,,efin_market_price_history_get end=2017-09-29/2017-12-29 period=5
+KTC,2017-12-31,18.6,30.7,,efin_market_price_history_get end=2017-12-29/2018-03-30 period=5
+SAWAD,2018-03-31,43.24288,22.16445,,efin_market_price_history_get end=2018-03-30/2018-06-29 period=5
+CBG,2018-12-31,30.75,54.25,,efin_market_price_history_get end=2018-12-28/2019-03-29 period=5
+GPSC,2019-09-30,70.25,85.75,,efin_market_price_history_get end=2019-09-30/2019-12-30 period=5
+TTB,2019-09-30,1.57,1.68,,efin_market_price_history_get end=2019-09-30/2019-12-30 period=5
+BAM,2019-12-31,18.1,20.0,,efin_market_price_history_get end=2019-12-30/2020-03-31 period=5
+SPRC,2019-12-31,10.7,4.42,,efin_market_price_history_get end=2019-12-30/2020-03-31 period=5
+PLANB,2019-12-31,7.42824,2.8931,,efin_market_price_history_get end=2019-12-30/2020-03-31 period=5
+PLANB,2020-03-31,2.8931,5.8644,,efin_market_price_history_get end=2020-03-31/2020-06-30 period=5
+JAS,2020-03-31,4.9,3.58,,efin_market_price_history_get end=2020-03-31/2020-06-30 period=5
+AEONTS,2020-03-31,98.75,108,,efin_market_price_history_get period=5 (adjusted close)
+TGH,2020-03-31,34.75,26,,efin_market_price_history_get period=5 (adjusted close); last trade 2020-03-26 (illiquid)
+DELTA,2020-06-30,5.375,15.65,,efin_market_price_history_get period=5 (adjusted close)
+DELTA,2020-09-30,15.65,48.6,,efin_market_price_history_get period=5 (adjusted close)
+DELTA,2020-12-31,48.6,29,,efin_market_price_history_get period=5 (adjusted close)
+DELTA,2021-03-31,29,57.8,,efin_market_price_history_get period=5 (adjusted close)
+DELTA,2022-06-30,33.3,65.4,,efin_market_price_history_get period=5 (adjusted close)
+HANA,2020-06-30,27.75,43.5,,efin_market_price_history_get period=5 (adjusted close)
+HANA,2021-12-31,88.5,48.75,,efin_market_price_history_get period=5 (adjusted close)
+IRPC,2020-09-30,1.92,3.72,,efin_market_price_history_get period=5 (adjusted close)
+BANPUU,2020-09-30,12.77385,24.22627,,efin_market_price_history_get period=5 (adjusted close); prices from current symbol BANPU (Efin has no history under BANPUU)
+BCH,2021-03-31,14.7,23.2,,efin_market_price_history_get period=5 (adjusted close)
+CPAXTT,2021-09-30,50.75,42,,efin_market_price_history_get period=5 (adjusted close); MAKRO-Lotus's share issue
+JMT,2021-09-30,43.47205,68.5,,efin_market_price_history_get period=5 (adjusted close)
+JMART,2021-09-30,39.5,57.5,,efin_market_price_history_get period=5 (adjusted close)
+COM7,2021-12-31,40.875,43,,efin_market_price_history_get period=5 (adjusted close)
+THG,2021-12-31,33.1376,74.0592,,efin_market_price_history_get period=5 (adjusted close)
+FORTH,2022-09-30,50.75,32.25,,efin_market_price_history_get period=5 (adjusted close)
+PS,2016-09-30,24.0,22.5,,efin_market_price_history_get (adjusted close); exit: 1:1 swap into PSH (listed 2016-12-01) so end close is PSH 2016-12-30
+TPC,2016-09-30,39.5,39.75,,"efin_market_price_history_get (adjusted close); exit: delisted 2017-01-30 (tender), end close 2016-12-30"
+BIGC,2017-06-30,223,198,,efin_market_price_history_get (adjusted close); exit: last trade 2017-09-27 before delisting 2017-09-28
+TF,2017-06-30,211,250,,efin_market_price_history_get (adjusted close); exit: close 2017-09-29 (delisted 2017-10-16)
+GLOW,2019-09-30,90,76.75,,efin_market_price_history_get (adjusted close); exit: last trade 2019-12-12 (GPSC tender was at 90 so this is conservative)
+ROBINS,2019-09-30,63.75,66,,efin_market_price_history_get (adjusted close); exit: still traded at 2019-12-30 but Efin has no 2019Q4 mcap (delisted 2020-02-20 into CRC)
+SCBB,2021-12-31,127,114,,efin_market_price_history_get (adjusted close); exit: SCBB has no price history in Efin so uses SCB (1:1 swap into SCBX)
+VNT,2021-12-31,38.5,34.25,,efin_market_price_history_get (adjusted close); exit: last trade 2022-03-11 (AGC tender)
+SVH,2022-09-30,476,430,,efin_market_price_history_get (adjusted close); exit: last trade 2022-12-07 before delisting 2022-12-08
+GL,2016-03-31,20.1,36,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+PTG,2016-03-31,13.9,24.6,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+TKN,2016-03-31,10.3,17.3,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+BSRC,2016-09-30,5.9,12.8,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+KSL,2016-09-30,4.04,5.65,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap; calendar quarter-end prices (fiscal quarters end Jan/Apr/Jul/Oct or Feb/May/Aug/Nov)
+STA,2016-09-30,11.27295,22.1605,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+AEONTS,2017-09-30,101,103.5,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap; calendar quarter-end prices (fiscal quarters end Jan/Apr/Jul/Oct or Feb/May/Aug/Nov)
+PTG,2019-03-31,10,19.5,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+STA,2020-03-31,11,27.25,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+SUPER,2020-03-31,0.35,0.94,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+TQM,2020-03-31,33.625,66.75,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+PSL,2021-03-31,12.4,20.9,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+RCL,2021-03-31,25.5,55,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+NEX,2021-09-30,8.25,19.5,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+SINGER,2021-09-30,39.304,53,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+TIPH,2021-09-30,42.5,77,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+TFG,2022-03-31,4.14,6.45,,efin_market_price_history_get period=5 (adjusted close); fills reversal gap
+JMART,2022-12-31,40.75,22.9,,efin_market_price_history_get (adjusted close); test period
+DITTO,2022-12-31,49.58135,34.25,,efin_market_price_history_get (adjusted close); test period
+DTAC,2022-12-31,46.75,52.25,,efin_market_price_history_get (adjusted close); test period; exit: last trade 2023-02-17 before amalgamation into TRUE (new); ignores 2023-03 move
+TRUEE,2022-12-31,4.84,5.1,,efin_market_price_history_get (adjusted close); test period; exit: last trade 2023-02-17 before amalgamation into TRUE (new); ignores 2023-03 move
+JMT,2023-09-30,47.75,25.5,,efin_market_price_history_get (adjusted close); test period
+EA,2024-03-31,23.64963,7.7336,,efin_market_price_history_get (adjusted close); test period
+EA,2024-09-30,6.17997,3.96,,efin_market_price_history_get (adjusted close); test period
+THG,2024-06-30,26.688,17.70304,,efin_market_price_history_get (adjusted close); test period
+TOP,2024-09-30,51.25,28.25,,efin_market_price_history_get (adjusted close); test period
+BTS,2024-09-30,4.5,6.1,,efin_market_price_history_get (adjusted close); test period
+CCET,2024-09-30,3.72,10.1,,efin_market_price_history_get (adjusted close); test period
+DELTA,2024-12-31,152.5,65.75,,efin_market_price_history_get (adjusted close); test period
+DELTA,2025-03-31,65.75,96,,efin_market_price_history_get (adjusted close); test period
+GLOBAL,2024-12-31,12.90783,6.46081,,efin_market_price_history_get (adjusted close); test period
+KTC,2025-03-31,45.5,24,,efin_market_price_history_get (adjusted close); test period
+DOHOME,2025-03-31,5.3844,2.86527,,efin_market_price_history_get (adjusted close); test period
+SAWAD,2025-06-30,16.1,30,,efin_market_price_history_get (adjusted close); test period
+BPP,2025-09-30,8.15,12.6,,efin_market_price_history_get (adjusted close); test period
+BPP,2026-03-31,12.5,11.3,,"efin_market_price_history_get (adjusted close); test period; exit: delisted 2026-07-31, close 2026-06-30"
+PTTGC,2025-12-31,21,36.5,,efin_market_price_history_get (adjusted close); test period
+TFG,2025-12-31,4.46,8.65,,efin_market_price_history_get (adjusted close); test period
+IRPC,2025-12-31,0.99,1.98,,efin_market_price_history_get (adjusted close); test period
+CCET,2026-03-31,4.84,9,,efin_market_price_history_get (adjusted close); test period
+KCE,2026-03-31,22.7,41.75,,efin_market_price_history_get (adjusted close); test period
+INTUCH,2023-12-31,71.5,69,,"efin_market_price_history_get (adjusted close); test period; exit: no next mcap, close 2024-03-29"
+BKI,2024-03-31,296,286,,"efin_market_price_history_get (adjusted close); test period; exit: delisted 2024-06-18, last trade 2024-06-17"
+CPAXTT,2024-06-30,27.25,32.5,,"efin_market_price_history_get (adjusted close); test period; exit: delisted 2024-10-01, last trade 2024-09-19"
+GULFI,2024-12-31,59.5,49.75,,"efin_market_price_history_get (adjusted close); test period; exit: old GULF prices under GULF symbol, last pre-amalgamation trade 2025-03-20"
+BANPUU,2026-03-31,15.81349,14.11452,,efin_market_price_history_get (adjusted close); test period; exit: BANPU prices (NVDR-style line has no history)
+AEONTS,2025-12-31,107.5,90,,"efin_market_price_history_get (adjusted close); test period; missing next mcap (Feb FY), close 2025-12-30 to 2026-03-31"
+BTS,2026-03-31,2.16,2.1,,"efin_market_price_history_get (adjusted close); test period; missing next mcap (Mar FY), close 2026-03-31 to 2026-06-30"
+VGI,2026-03-31,0.93,0.93,,"efin_market_price_history_get (adjusted close); test period; missing next mcap (Mar FY), close 2026-03-31 to 2026-06-30"
